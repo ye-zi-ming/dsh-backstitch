@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 224" width="980" height="224" role="img" aria-label="Illustrative data only. With five checked tasks for each approach, the usual approach had one first pass and two manual fixes. Asking for a sample first had three first passes and one manual fix.">
+<title>Illustrative data only. With five checked tasks for each approach, the usual approach had one first pass and two manual fixes. Asking for a sample first had three first passes and one manual fix.</title>
+<defs><linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%"><stop stop-color="#0c182f"/><stop offset="100%" stop-color="#182f59"/></linearGradient></defs>
+<g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<rect x="0" y="0" width="980" height="224" rx="18" fill="url(#bg)" stroke="none"/>
+<rect x="30" y="19" width="103" height="30" rx="7" fill="#2c446e" stroke="none"/>
+<text x="81.5" y="40" font-weight="650" font-size="17" fill="#d9e9ff" text-anchor="middle">Example</text>
+<text x="150" y="40" font-weight="500" font-size="18" fill="#b6c6e7" text-anchor="start">Same model and task type · 5 checks each</text>
+<path d="M32 97H948" stroke="#3c4e6f"/>
+<text x="396" y="82" font-weight="650" font-size="19" fill="#86b5ff" text-anchor="middle">First pass</text>
+<text x="34" y="138" font-weight="600" font-size="21" fill="#eff6ff" text-anchor="start">Usual approach</text>
+<rect x="284" y="120" width="22" height="22" rx="5.94" fill="#86b5ff" stroke="none"/>
+<rect x="314" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="344" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="374" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="404" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<text x="446" y="139" font-weight="650" font-size="24" fill="#eff6ff" text-anchor="start">1/5</text>
+<text x="34" y="193" font-weight="600" font-size="21" fill="#eff6ff" text-anchor="start">Sample first</text>
+<rect x="284" y="175" width="22" height="22" rx="5.94" fill="#86b5ff" stroke="none"/>
+<rect x="314" y="175" width="22" height="22" rx="5.94" fill="#86b5ff" stroke="none"/>
+<rect x="344" y="175" width="22" height="22" rx="5.94" fill="#86b5ff" stroke="none"/>
+<rect x="374" y="175" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="404" y="175" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<text x="446" y="194" font-weight="650" font-size="24" fill="#eff6ff" text-anchor="start">3/5</text>
+<text x="754" y="82" font-weight="650" font-size="19" fill="#ffc45d" text-anchor="middle">Manual fixes</text>
+<rect x="642" y="120" width="22" height="22" rx="5.94" fill="#ffc45d" stroke="none"/>
+<rect x="672" y="120" width="22" height="22" rx="5.94" fill="#ffc45d" stroke="none"/>
+<rect x="702" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="732" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="762" y="120" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<text x="804" y="139" font-weight="650" font-size="24" fill="#eff6ff" text-anchor="start">2/5</text>
+<rect x="642" y="175" width="22" height="22" rx="5.94" fill="#ffc45d" stroke="none"/>
+<rect x="672" y="175" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="702" y="175" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="732" y="175" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<rect x="762" y="175" width="22" height="22" rx="5.94" fill="#354a70" stroke="none"/>
+<text x="804" y="194" font-weight="650" font-size="24" fill="#eff6ff" text-anchor="start">1/5</text>
+</g>
+</svg>

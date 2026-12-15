@@ -14,25 +14,30 @@ Copyright © 2026 Zi-Ming Ye (@ye-zi-ming). All rights reserved.
 未明确授予的全部权利。安装或使用本软件即表示接受本协议。如不同意，请勿
 安装或使用。
 
-2. 个人非商业使用
+2. 允许的使用
 
-许可人授予自然人一项非独占、不可转让、不可再许可的使用许可。你可以在本人
-控制的设备上，为自己的非商业目的安装、运行和配置本软件，包括个人学习、
-个人兴趣项目及复盘自己的 AI 协作方式。你可以为此保留合理数量的私人备份，
-并应保留其中的版权和许可声明。
+许可人授予个人和单位一项非独占、不可转让、不可再许可的许可。单位包括
+企业、机构和其他组织。你可以在有权使用或管理的设备上安装、配置和运行
+本软件，用于下列目的。
 
-3. 需要事先另行书面授权的使用
+- 个人学习、研究和个人项目。
+- 受雇工作和单位内部业务。单位可以为内部团队统一安装、配置、更新
+  和管理本软件，供本单位获授权的人员内部使用。
+- 顾问服务和客户项目，包括收费项目。你可以用本软件辅助完成工作，
+  并向雇主或客户交付成果，只要交付物不包含本软件或其组成部分。
 
-以下行为须先获得许可人的单独书面授权，未获授权不得进行。
+为上述用途，你或你的单位可以制作必要的内部安装副本和合理数量的备份，
+并须在副本中保留版权和许可声明。单位内部部署不构成对外分发。
 
-- 企业、机构或其他组织的部署或使用，包括内部使用、团队共享以及个人代表
-  组织执行工作。组织是否营利、是否向最终用户收费不影响本项限制。
-- 任何商业用途，包括受雇工作、收费咨询、客户交付、经营活动、商业产品
-  开发和提供收费或由商业活动支持的服务。
-- 分发、公开上传、发布、转售、出租、转让、再许可本软件或其部分内容，
-  将其集成进其他产品或服务，或以托管服务等形式供他人使用。
-- 超出正常安装、配置、运行和私人备份需要的复制、修改、制作衍生版本、
-  提取或公开源代码、反向工程、反编译、反汇编，以及移除或掩盖权利声明。
+3. 本许可禁止的行为
+
+- 向外部分发本软件或其任何部分，包括公开上传、提供下载或随项目成果
+  向客户交付本软件副本。客户可自行向许可人取得本软件。
+- 转售、出租、转让或再许可本软件，或向外部用户提供本软件的托管服务。
+- 将本软件或其任何部分嵌入、捆绑或集成到其他产品或服务中。
+  在 DeepSeek Harness 中按说明安装和使用本插件属于第 2 条允许的使用。
+- 超出第 2 条允许范围的复制、修改、制作衍生版本、提取或公开源代码、
+  反向工程、反编译、反汇编，以及移除或掩盖权利声明。
 
 本协议不限制适用法律规定不得通过合同排除或限制的权利。单独书面授权与
 本协议不一致时，以该授权明确覆盖的范围为准。联系方式见本协议开头。
@@ -63,33 +68,40 @@ proprietary. All rights not expressly granted are reserved. By installing or
 using the Software, you accept this agreement. If you disagree, do not install
 or use the Software.
 
-2. Personal, non-commercial use
+2. Permitted use
 
-The Licensor grants an individual a non-exclusive, non-transferable,
-non-sublicensable license to install, run and configure the Software on
-devices under that individual's control solely for personal, non-commercial
-purposes. Examples include personal learning, hobbies and reviewing one's own
-collaboration with AI. You may keep a reasonable number of private backups for
-these purposes and must preserve copyright and license notices in them.
+The Licensor grants individuals and organizations a non-exclusive,
+non-transferable, non-sublicensable license. Organizations include companies,
+institutions and other entities. You may install, configure and run the
+Software on devices you are authorized to use or administer for the following
+purposes.
 
-3. Uses requiring separate prior written authorization
+- Personal study, research and personal projects.
+- Employment and internal business operations. An organization may centrally
+  install, configure, update and manage the Software for internal use by its
+  authorized personnel across its teams.
+- Consulting and client projects, including paid engagements. You may use the
+  Software as a tool and deliver the resulting work to employers or clients
+  as long as the deliverables do not include the Software or any part of it.
 
-Each of the following requires separate prior written authorization from the
-Licensor.
+You or your organization may make the internal installation copies needed
+for these purposes and a reasonable number of backups. Keep all copyright
+and license notices in each copy. Internal deployment within an organization
+does not constitute external distribution.
 
-- Deployment or use by or on behalf of a business, institution or other
-  organization, including internal use, team sharing and work performed on
-  its behalf. This applies regardless of profit status or end-user fees.
-- Any commercial use, including employment, paid consulting, client work,
-  business operations, commercial product development, or providing paid or
-  commercially supported services.
-- Distribution, public upload, publication, resale, rental, transfer or
-  sublicensing of any part of the Software, integration into another product
-  or service, or making it available to others as a hosted service or otherwise.
-- Copying beyond normal installation, configuration, operation and private
-  backup, modification, creating derivative versions, extracting or publishing
-  source code, reverse engineering, decompilation, disassembly, or removing or
-  obscuring rights notices.
+3. Prohibited uses under this license
+
+- Distributing the Software or any part of it externally, including uploading
+  it publicly, offering downloads or giving a client a copy with project
+  deliverables. Clients may obtain their own copy from the Licensor.
+- Reselling, renting, transferring or sublicensing the Software, or making it
+  available to external users as a hosted service.
+- Embedding, bundling or integrating the Software or any part of it into
+  another product or service. Installing and using this plugin in DeepSeek
+  Harness as documented is a permitted use under Section 2.
+- Copying beyond the scope of Section 2, modifying, creating derivative
+  versions, extracting or publishing source code, reverse engineering,
+  decompiling, disassembling, or removing or obscuring rights notices.
 
 Nothing in this agreement restricts rights that applicable law does not permit
 a contract to exclude or restrict. A separate written authorization controls

@@ -1,35 +1,91 @@
-# dsh-backstitch
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cover-en-small.png">
+  <img width="100%" src="assets/cover-en.png" alt="dsh-backstitch · 回形针 — AI keeps evolving. Are you keeping up?">
+</picture>
+</p>
 
-**For personal, non-commercial use only.** Organizations, teams and commercial users need separate prior written authorization. Read the [proprietary license](LICENSE) before installing.
+<p align="center">
+  <a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.3"><img src="assets/get-en.svg" alt="Get plugin" width="110" height="32"></a>
+  <a href="#install"><img src="assets/guide-en.svg" alt="Install" width="86" height="32"></a>
+  <a href="README.md"><img src="assets/to-zh.svg" alt="简体中文" width="100" height="32"></a>
+</p>
 
-[中文](README.md) · [ye-zi-ming/dsh-backstitch](https://github.com/ye-zi-ming/dsh-backstitch) · `0.1.2`
+<p align="center"><strong>Get more from the model you already use.</strong><br>同一个模型，换一种配合方式。</p>
 
-When you keep correcting a reply, fixing files yourself or running into errors, dsh-backstitch suggests one change you can try in DeepSeek Harness (DSH). For example, ask for one example row before processing a whole spreadsheet. Check comparable tasks the same way to see which approach works for you and your model.
+You probably remember the last time you switched models. How many times last week did you type “Still wrong” and finish the job yourself?
 
-## Install
+**dsh-backstitch tracks how you work with AI.** This DeepSeek Harness plugin helps you see which requirements you keep repeating and which jobs you finish by hand. It can suggest a clearer question, a smaller task or a check to agree on up front. Try it with the same model next time and see if it saves a round of rework.
 
-Compatibility ranges are DSH `^0.3.0-rc.2` and Node.js `^22.19.0 || >=24.0.0`. Desktop and Web use separate profiles. Install in the one you use. Each profile keeps its own journal.
+## Three tries. The same date.
 
-- **Desktop** — In the DSH plugin manager, choose the option to add a plugin and use the [dsh-backstitch-0.1.2.tgz download link](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.2/dsh-backstitch-0.1.2.tgz). Enable it and open **Settings → dsh-backstitch**.
-- **Web** — Run this command on the computer hosting DSH. Start or restart DSH with the `web` profile, then refresh the page.
+Imagine you need to standardize dates across 200 spreadsheets. You ask for a sample, but the model keeps returning the same date. The plugin suggests asking it to show both interpretations.
 
-```sh
-dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.2/dsh-backstitch-0.1.2.tgz
-```
+<p align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/example-en-dark-small.png">
+  <source media="(max-width: 600px)" srcset="assets/example-en-small.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/example-en-dark.png">
+  <img width="100%" src="assets/example-en.png" alt="In the same chat, “Still wrong” produces the same date again. Asking for one sample per interpretation produces two formats to choose from.">
+</picture>
+</p>
 
-Use DSH on the host machine for AI reviews, model selection and exports. After an upgrade, fully quit and reopen DSH so the interface and service use the same version.
+**You changed the job you gave the model.** Pick the right format for one row before handing over 200 spreadsheets.
 
-## Your first note
+<details>
+<summary><strong>See the original chat</strong> · Two turns with the same Qwen3 4B Instruct model</summary>
 
-1. Find a completed reply and select **Add note** beside the copy and rating buttons. Hover over an older reply or focus it with the keyboard. On narrow screens, look for the pen icon. Replies without a native toolbar keep an inline **＋ Add note** action.
-2. Choose **Review with AI** for one suggested change and a prompt you can reuse. Or choose **Write it myself**, type a sentence and choose **Save practice**. You can switch between **Full review** and **Back to quick note** without losing your draft.
-3. Once saved, choose **Close** at the lower right. `Esc` works when the card has focus. If an undo confirmation is open, `Esc` cancels it first. Your note stays in **Settings → dsh-backstitch → My practices**. Closing sends no message and creates no memory or skill.
+The task was simulated in an isolated local session. The replies and suggestions are real. No spreadsheets were processed. The examples above are translated from this conversation in Chinese.
 
-![dsh-backstitch review with a suggested change, a reusable prompt and a Close button](https://raw.githubusercontent.com/ye-zi-ming/dsh-backstitch/main/assets/01-review.png)
+**First, the model repeats itself.** After several corrections, the plugin suggests a different question.
+
+![A suggestion below the repeated date with a Copy to try action](assets/02-reminder.png)
+
+**Next, you get two formats to choose from.** Tell the plugin whether it helped, try a different approach or skip the follow-up.
+
+![The next answer offers two choices and a one-time follow-up](assets/03-followup.png)
+
+</details>
+
+## Change one habit
+
+| When this happens | Try asking |
+| --- | --- |
+| **You keep rephrasing the goal** | “Show me one result that meets the brief and one near miss. What makes them different?” |
+| **One fix breaks something else** | “Edit one sheet. List the columns you changed. Wait for my OK before doing the rest.” |
+| **A feature disappears after a merge** | “Rerun all the tests from phase one. List any that failed or didn’t run.” |
+
+If trouble repeats in a chat or project, a suggestion may appear below the latest reply. **Copy to try** only copies the text. Continue the same chat within 24 hours and the plugin will ask once, on the next turn, whether it helped. You can mute suggestions for 24 hours.
+
+<details>
+<summary>Give feedback, try another approach or undo a mute</summary>
+
+Use **Show the previous prompt** to check what was suggested. Your edits stay in the chat.
+
+- **Helped · save practice** keeps it in your journal. Selecting **Helped** again for a reused practice keeps one entry.
+- **Try another way** changes the suggestion. **Did not try** ends the follow-up without counting a success.
+- You can mute reminders for 24 hours. A temporary **Undo** action lets you reverse feedback or a mute.
+
+An error can come from inputs, dependencies or permissions. dsh-backstitch suggests what to check and does not score you or the model.
+
+</details>
+
+## Keep a turn with a tap
+
+1. On any completed reply, choose **Add note** beside the copy and rating buttons. Hover or focus an older reply to see it. On small screens, look for the pen.
+2. Choose **Review with AI** for a practical change and a prompt you can reuse. Prefer your own words? Choose **Write it myself**.
+3. Once the note is saved, choose **Close**. Find it later in **Settings → dsh-backstitch → My practices**.
+
+![A saved review in DSH with a suggestion, reusable prompt and Close button. Illustrative exchange with a demo model.](assets/01-review-en.png)
+
+*The English interface is shown with a simulated conversation.*
+
+**Copy** gives you time to edit. **Copy and send** immediately adds the prompt to the original chat as a new message and may incur model charges. Drafts, references and attachments stay in the composer.
+
+<details>
+<summary>Edit, undo or delete a note, or turn a practice into memory or a skill</summary>
 
 **＋ Add note** in Settings uses the last completed turn of the active main chat. Without a confirmed turn, you can write and copy a standalone note. Sending stays disabled. Choosing AI again for the same turn reopens the saved entry without another model call.
-
-### Copy, send or edit
 
 - **Copy** takes only the prompt, preserving line breaks. Choose **Edit → Save** to revise it first.
 - **Copy and send** appends the same prompt to the original chat as one new user message. Your chat model handles it and may charge for the request. The composer keeps its draft, references and attachments. Sending is disabled for a different, ambiguous or read-only chat.
@@ -38,7 +94,119 @@ Use DSH on the host machine for AI reviews, model selection and exports. After a
 
 If an older service is still running after an update, clicking Copy or Copy and send may temporarily read up to 10 recently saved, reusable practices to check the current note. If the check fails, the action stops. Fully restart DSH before trying again.
 
-### Use a separate review model
+Most notes can stay private. For a reusable prompt, choose **Save as memory** for a stable preference or **Create skill** for a procedure with a trigger, steps and checks.
+
+Select the project or all DSH projects, edit the content and choose **Preview file**. Check the destination and full text before **Confirm write**. Reflections, approvals and trial statistics are excluded by default. The model may read exported files, and project files may enter version control.
+
+</details>
+
+## Did the change actually help?
+
+Open **Settings → dsh-backstitch** to see how many turns in the last 30 days needed a manual fix or a clarification. Select a count to see the evidence. Fixing four files in one turn still counts as one turn.
+
+Want to find out whether asking for a sample is worth keeping? Open a note in **My practices** and choose **Try this practice**. Keep the model and checks the same on comparable tasks. Record the outcomes and open **Compare** to see which approach passed more often on the first try.
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/practice-en-small.svg">
+  <img width="100%" src="assets/practice-en.svg" alt="Illustrative data, five checked tasks per approach. Usual practice had one first pass and two manual fixes. Asking for a sample first had three first passes and one manual fix.">
+</picture>
+</p>
+
+These numbers are examples. The question for your own work is whether you still had to step in.
+
+<details>
+<summary><strong>Read a sample comparison</strong> · First-pass results and manual fixes</summary>
+
+**The numbers in this screenshot are illustrative.** They show how to read the comparison and cannot predict your results.
+
+![An example comparing a usual approach with asking for a sample first. Illustrative data.](assets/05-compare-en.png)
+
+Expand a note in **My practices** and choose **Try this practice**, or choose **··· → Try a practice** on the latest reply. Use **Record outcome** when done. **Compare** also lets you log completed tasks. Copying, sending and planning do not count as checking a task.
+
+Keep task type, model label, task label and checks consistent. Record your usual approach as a baseline. First-pass and self-fix rates use checked tasks only. Percentage-point differences require a model label and at least three checked tasks per approach. Mixed checks are flagged. Task difficulty and which results you log can affect comparisons.
+
+</details>
+
+<details>
+<summary>Find previous notes, confirm file changes or review approvals</summary>
+
+![A saved practice with a link to the source chat and feedback on a trial](assets/04-experience-en.png)
+
+**Settings → dsh-backstitch** shows one pending signal at a time. Choose **I fixed it**, **Normal change**, **Automated edit** or **Skip**. Use **Change decision** immediately, or return to **All reviews** later. For approvals, select **View approval details** to check the action and scope first.
+
+The last 30 days count confirmed fixes and clarifications separately by chat and turn, using the first observation time. Four files fixed in one turn count once. Select a count for evidence. Manual and AI notes count by first save. Helpful feedback counts on the date you gave it. Tip feedback does not add a second personal note. Unknown historical dates stay separate.
+
+**More** compares the preceding 30 days and shows 12 weeks of raw signals and a separate approvals ledger. The weekly system count opens matching grants since Monday at local midnight. **Show all** restores the retained history. Approvals, tool results and coincident file changes are separate observations.
+
+</details>
+
+<a name="install"></a>
+
+## Installation
+
+**v0.1.3** · [Plugin (.tgz)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/dsh-backstitch-0.1.3.tgz) · [Windows offline kit (.zip)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/dsh-backstitch-0.1.3-Windows.zip) · [Checksums](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/SHA256SUMS) · [License](LICENSE)
+
+On Windows 11 ARM64, we verified installation and note retrieval in DSH Web. Desktop and Web each use their own profile and journal.
+
+**Windows and macOS Desktop**
+
+1. Open **Plugins → Add plugin** in DSH. Paste the URL below into **Package name or address**.
+2. Choose **Install**. When it finishes, choose **Enable now**.
+3. Open **Settings → dsh-backstitch**. After a reply finishes, look for **Add note** beside Copy.
+
+```text
+https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/dsh-backstitch-0.1.3.tgz
+```
+
+<details>
+<summary><strong>Slow download on Windows? Installing from a local file?</strong></summary>
+
+**Download** · Extract the entire [Windows offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/dsh-backstitch-0.1.3-Windows.zip) into a permanent folder. Open `START.html`, choose **Copy address** and paste it into **Package name or address** in DSH. Keep the `.tgz` intact.
+
+**Verify** · Open PowerShell in the folder containing the package. Compare its digest with [SHA256SUMS for v0.1.3](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/SHA256SUMS). For other versions, use the corresponding filename and checksum. Stop if the hashes differ.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\dsh-backstitch-0.1.3.tgz
+```
+
+**Install locally** · Keep the package in a permanent folder. Paste its full path without surrounding quotes into **Package name or address**, for example `D:\DSH plugins\dsh-backstitch-0.1.3.tgz`. Changing the npm registry generally won’t help with a direct GitHub download.
+
+**Upgrades** · Let current tasks finish. Quit DSH from the [Windows system tray](https://github.com/deepseek-ai/deepseek-harness/blob/master/apps/desktop/README.md) or use `⌘Q` on macOS, then reopen it. Desktop and Web keep separate profiles and journals.
+
+</details>
+
+<details>
+<summary><strong>Install for Web</strong> · Windows PowerShell, macOS and Linux</summary>
+
+Run the matching command on the computer hosting DSH. If Windows cannot find `dsh.cmd`, register the dsh command in Desktop or install the DSH CLI. Then open a new terminal.
+
+Windows PowerShell
+
+```powershell
+dsh.cmd plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/dsh-backstitch-0.1.3.tgz
+```
+
+macOS or Linux
+
+```sh
+dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.3/dsh-backstitch-0.1.3.tgz
+```
+
+Restart the service with the `web` profile and refresh the page.
+
+</details>
+
+The plugin targets DSH `^0.3.0-rc.2` and Node.js `^22.19.0 || >=24.0.0`. Desktop includes its own runtime. For a standalone DSH CLI, check the host requirements too. For example, `@deepseek-ai/dsh@0.3.0-rc.2` requires Node.js `^24.22.3 || >=26.13.1`.
+
+## Models and privacy
+
+Reminders run locally. **Review with AI** sends the selected model a recent excerpt ending at the chosen turn. Charges may apply. **For sensitive work, choose Write it myself.** Redaction can miss names, paths with spaces and network shares. Local records are plain text and remain after you uninstall the plugin.
+
+<details>
+<summary>Change the review model, check what gets sent or handle incomplete replies</summary>
+
+Use DSH on the host machine for AI reviews, model selection and exports.
 
 Open **Add note → Review model → Change** or **Settings → dsh-backstitch → More → Review model**. Select a model and choose **Save review model**. The default follows the current chat. Changing it affects only new reviews and leaves your chat model unchanged.
 
@@ -48,43 +216,10 @@ For additional providers, open **DSH Settings → Models → Add provider** or c
 
 dsh-backstitch prepares one local suggestion based on the turn and asks the selected model to tailor it to the conversation. Small models may repeat the draft or misunderstand the task. Check the prompt before sending. An incomplete or truncated response is never saved automatically or retried. Use **Edit local draft** to adapt and save the suggestion yourself.
 
-## When work stalls
+</details>
 
-If a model repeatedly swaps the month and day, dsh-backstitch may suggest asking for a concrete example.
-
-> Show the two possible date formats with one example output each. Let me choose before editing.
-
-**Copy to try** lets you edit and send the wording yourself. dsh-backstitch asks once on the next turn of the same conversation within 24 hours. Use **Show the previous prompt** to check the suggestion.
-
-- **Helped · save practice** keeps it in your journal. Selecting **Helped** again for a reused practice keeps one entry.
-- **Try another way** changes the suggestion. **Did not try** ends the follow-up without counting a success.
-- You can mute reminders for 24 hours. A temporary **Undo** action lets you reverse feedback or a mute.
-
-An error can come from inputs, dependencies or permissions. dsh-backstitch suggests what to check and does not score you or the model.
-
-## Review your decisions
-
-**Settings → dsh-backstitch** shows one pending signal at a time. Choose **I fixed it**, **Normal change**, **Automated edit** or **Skip**. Use **Change decision** immediately, or return to **All reviews** later. For approvals, select **View approval details** to check the action and scope first.
-
-The last 30 days count confirmed fixes and clarifications separately by chat and turn, using the first observation time. Four files fixed in one turn count once. Select a count for evidence. Manual and AI notes count by first save. Helpful feedback counts on the date you gave it. Tip feedback does not add a second personal note. Unknown historical dates stay separate.
-
-**More** compares the preceding 30 days and shows 12 weeks of raw signals and a separate approvals ledger. The weekly system count opens matching grants since Monday at local midnight. **Show all** restores the retained history. Approvals, tool results and coincident file changes are separate observations.
-
-## Compare approaches
-
-Expand a note in **My practices** and choose **Try this practice**, or choose **··· → Try a practice** on the latest reply. Use **Record outcome** when done. **Compare** also lets you log completed tasks. Copying, sending and planning do not count as checking a task.
-
-Keep task type, model label, task label and checks consistent. Record your usual approach as a baseline. First-pass and self-fix rates use checked tasks only. Percentage-point differences require a model label and at least three checked tasks per approach. Mixed checks are flagged. Task difficulty and which results you log can affect comparisons.
-
-The screenshots show an isolated local conversation and illustrative comparison data. The figures demonstrate how to read the chart and do not predict results.
-
-## Share a practice with your agent
-
-Most notes can stay private. For a reusable prompt, choose **Save as memory** for a stable preference or **Create skill** for a procedure with a trigger, steps and checks.
-
-Select the project or all DSH projects, edit the content and choose **Preview file**. Check the destination and full text before **Confirm write**. Reflections, approvals and trial statistics are excluded by default. The model may read exported files, and project files may enter version control.
-
-## Commands
+<details>
+<summary>Commands, configuration and local files</summary>
 
 ```text
 /backstitch            signals, confirmed turns, notes, feedback and pending counts
@@ -93,7 +228,7 @@ Select the project or all DSH projects, edit the content and choose **Preview fi
 /backstitch help       command usage
 ```
 
-## Configuration and local files
+### Configuration and local files
 
 Configure the existing `backstitch` entry in your DSH installation. Avoid loading a second instance.
 
@@ -126,8 +261,10 @@ Files are plain text and survive uninstall. Paths and notes may contain personal
 
 This edition contains prebuilt host and client bundles. Installation runs no build scripts. Keep the included license.
 
-## Copyright and licensing
+</details>
 
-Copyright © 2026 [Zi-Ming Ye (@ye-zi-ming)](https://github.com/ye-zi-ming). All rights reserved.
+## License
 
-Individuals may use and back up the plugin on devices they control for personal, non-commercial purposes. Work for employers or clients, redistribution, resale and product integration require prior written authorization. Your rights in notes, prompts and exports remain unchanged. See [LICENSE](LICENSE) for the terms and statutory exceptions.
+The [proprietary license](LICENSE) allows personal use and internal deployment across an organization. You can use the plugin on paid assignments and deliver your work to clients. External distribution, resale and integration of the plugin into other products or services are prohibited.
+
+© 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming)　·　[简体中文](README.md)　·　[Releases](https://github.com/ye-zi-ming/dsh-backstitch/releases)
