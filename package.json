@@ -1,0 +1,63 @@
+{
+  "name": "dsh-backstitch",
+  "version": "0.1.2",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Zi-Ming Ye",
+    "url": "https://github.com/ye-zi-ming"
+  },
+  "description": "A collaboration coach for DeepSeek Harness. Review any turn with a model of your choice, adjust how you ask and verify, and compare task outcomes.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ye-zi-ming/dsh-backstitch.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh",
+    "cordis",
+    "plugin",
+    "rework",
+    "ledger",
+    "consent",
+    "approval"
+  ],
+  "type": "module",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "LICENSE",
+    "README.en.md",
+    "README.md",
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib/client.js",
+    "lib/host.js",
+    "locale/en.json",
+    "locale/zh.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

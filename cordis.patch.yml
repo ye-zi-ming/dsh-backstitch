@@ -1,0 +1,5 @@
+# Bundle patch layer: this row loads the package's main entry as a Host plugin.
+# dsh-backstitch stores local observations and editable reviews outside session logs.
+- insert:
+    - id: backstitch
+      name: dsh-backstitch

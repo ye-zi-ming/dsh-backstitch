@@ -1,0 +1,116 @@
+回形针（dsh-backstitch）专有软件许可协议
+dsh-backstitch Proprietary Software License
+
+Copyright © 2026 Zi-Ming Ye (@ye-zi-ming). All rights reserved.
+版权人及许可人  Zi-Ming Ye（GitHub @ye-zi-ming）
+许可联系入口  https://github.com/ye-zi-ming
+
+中文
+
+1. 适用范围
+
+本协议适用于随附本协议的回形针（dsh-backstitch）插件、配套文档及
+许可人有权许可的相关资源，合称“本软件”。本软件为专有软件。许可人保留
+未明确授予的全部权利。安装或使用本软件即表示接受本协议。如不同意，请勿
+安装或使用。
+
+2. 个人非商业使用
+
+许可人授予自然人一项非独占、不可转让、不可再许可的使用许可。你可以在本人
+控制的设备上，为自己的非商业目的安装、运行和配置本软件，包括个人学习、
+个人兴趣项目及复盘自己的 AI 协作方式。你可以为此保留合理数量的私人备份，
+并应保留其中的版权和许可声明。
+
+3. 需要事先另行书面授权的使用
+
+以下行为须先获得许可人的单独书面授权，未获授权不得进行。
+
+- 企业、机构或其他组织的部署或使用，包括内部使用、团队共享以及个人代表
+  组织执行工作。组织是否营利、是否向最终用户收费不影响本项限制。
+- 任何商业用途，包括受雇工作、收费咨询、客户交付、经营活动、商业产品
+  开发和提供收费或由商业活动支持的服务。
+- 分发、公开上传、发布、转售、出租、转让、再许可本软件或其部分内容，
+  将其集成进其他产品或服务，或以托管服务等形式供他人使用。
+- 超出正常安装、配置、运行和私人备份需要的复制、修改、制作衍生版本、
+  提取或公开源代码、反向工程、反编译、反汇编，以及移除或掩盖权利声明。
+
+本协议不限制适用法律规定不得通过合同排除或限制的权利。单独书面授权与
+本协议不一致时，以该授权明确覆盖的范围为准。联系方式见本协议开头。
+
+4. 用户内容与第三方权利
+
+本协议不向许可人转让你对会话、笔记、提示词、导出文件和其他用户内容依法
+享有的权利。你可保留和使用这些内容，但这不扩大本软件的使用许可。第三方
+软件、模型、服务和材料适用其各自条款，相关费用由相应服务约定。本协议
+不撤回任何人已依其他有效许可取得的权利。
+
+5. 终止及责任
+
+违反本协议时，许可人可终止本许可。许可终止后，应停止使用并删除本软件的
+副本及备份，法律另有规定或另有书面授权的除外。你可保留自己的数据。
+在适用法律允许的范围内，本软件按现状提供。许可人不保证软件始终可用、
+无错误或 AI 建议准确，也不承担使用本软件导致的间接损失。法律规定不能
+排除或限制的责任不受影响。
+
+English
+
+1. Scope
+
+This agreement covers the dsh-backstitch plugin, accompanying
+documentation and related assets distributed with it that Zi-Ming Ye (the
+Licensor) is entitled to license, collectively the Software. The Software is
+proprietary. All rights not expressly granted are reserved. By installing or
+using the Software, you accept this agreement. If you disagree, do not install
+or use the Software.
+
+2. Personal, non-commercial use
+
+The Licensor grants an individual a non-exclusive, non-transferable,
+non-sublicensable license to install, run and configure the Software on
+devices under that individual's control solely for personal, non-commercial
+purposes. Examples include personal learning, hobbies and reviewing one's own
+collaboration with AI. You may keep a reasonable number of private backups for
+these purposes and must preserve copyright and license notices in them.
+
+3. Uses requiring separate prior written authorization
+
+Each of the following requires separate prior written authorization from the
+Licensor.
+
+- Deployment or use by or on behalf of a business, institution or other
+  organization, including internal use, team sharing and work performed on
+  its behalf. This applies regardless of profit status or end-user fees.
+- Any commercial use, including employment, paid consulting, client work,
+  business operations, commercial product development, or providing paid or
+  commercially supported services.
+- Distribution, public upload, publication, resale, rental, transfer or
+  sublicensing of any part of the Software, integration into another product
+  or service, or making it available to others as a hosted service or otherwise.
+- Copying beyond normal installation, configuration, operation and private
+  backup, modification, creating derivative versions, extracting or publishing
+  source code, reverse engineering, decompilation, disassembly, or removing or
+  obscuring rights notices.
+
+Nothing in this agreement restricts rights that applicable law does not permit
+a contract to exclude or restrict. A separate written authorization controls
+to the extent it expressly covers a conflicting term. See the contact link at
+the top of this agreement.
+
+4. User content and third-party rights
+
+You do not transfer to the Licensor any rights you hold in conversations, notes,
+prompts, exported files or other user content. You may keep and use that content.
+Doing so does not expand the license to use the Software. Third-party software,
+models, services and materials remain subject to their own terms and fees.
+This agreement does not revoke rights previously obtained under other valid
+licenses.
+
+5. Termination and responsibility
+
+The Licensor may terminate this license for a breach. Upon termination, stop
+using the Software and delete its copies and backups, except as otherwise
+required by law or authorized in writing. You may keep your own data.
+To the extent permitted by applicable law, the Software is provided as is.
+The Licensor does not warrant uninterrupted or error-free operation or accurate
+AI advice and is not liable for indirect losses resulting from use. Nothing
+excludes or limits liability that cannot lawfully be excluded or limited.
