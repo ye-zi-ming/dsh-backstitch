@@ -1,11 +1,14 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/cover-en-small.png">
-    <img src="assets/cover-en.png" width="100%" alt="dsh-backstitch · 回形针 — AI keeps evolving. Keep it up!">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center"><a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4">v0.1.4</a> · <a href="#install">Install</a> · <a href="#growth">Progress</a> · <a href="#features">All features</a> · <a href="README.md">简体中文</a></p>
+<picture><source media="(max-width: 600px)" srcset="assets/cover-en-small.png">![dsh-backstitch · 回形针 — AI keeps evolving. Keep it up!](assets/cover-en.png)</picture>
+
+</div>
+
+<div align="center">
+
+[v0.1.4](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4) · [Install](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#install) · [Progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) · [All features](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#features) · [简体中文](README.md)
+
+</div>
 
 **Last month it took three tries to explain a task. Can you get it across in one today?**
 
@@ -26,7 +29,7 @@ For your first review, click **Help** next to the copy and rating buttons on any
 <details>
 <summary><strong>Install online for DSH Web</strong> · Windows PowerShell, macOS and Linux</summary>
 
-Run one command on the computer hosting DSH.
+For **DSH Web**, run one command on the computer hosting the service.
 
 **Windows PowerShell**
 
@@ -46,10 +49,11 @@ Restart the service with the `web` profile and refresh the page. Desktop and Web
 
 **Need an offline copy?** Download v0.1.4 for your system.
 
-<p align="center">
-  <a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz"><img alt="Download for macOS (.tgz)" src="assets/mac.svg" width="130"></a>
-  <a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip"><img alt="Download for Windows (.zip)" src="assets/windows.svg" width="136"></a>
-</p>
+<div align="center">
+
+[![Download for macOS (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz) [![Download for Windows (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip)
+
+</div>
 
 <details>
 <summary>Offline installation, upgrades and checksums</summary>
@@ -83,11 +87,15 @@ Finish running tasks before upgrading. Use **Update** when the market offers it.
 
 Open **Settings → dsh-backstitch → Learning progress**. To see whether your requests are getting more precise, choose **Wording**, keep the review model fixed and switch between **Week**, **Month** and **Year**. You can also view your total or any of the other seven skills.
 
-<p align="center"><img src="assets/progress-en.png" width="564" alt="Illustrative wording trend over 12 weeks. The 48 sample scores average 71.2 out of 100."></p>
+<div align="center">
+
+![Illustrative wording trend over 12 weeks. The 48 sample scores average 71.2 out of 100.](assets/progress-en.png)
+
+</div>
 
 *This example uses 48 simulated records, four per week. The other screenshots also use sample data.*
 
-One week in the chart drops from 81 to 72. Open **Averages and sample counts by period**, then use **Score details** to revisit the original chats. Suppose several low scores came from saying “change that one” after discussing two files. Try one small habit next week. **Name the file and column you want changed.**
+In the example, Wording fell from 81 in week eight to 72 in week nine. Open **Averages and sample counts by period**, then use **Score details** to revisit the original chats. Suppose several low scores came from saying “change that one” after discussing two files. Try one small habit next week. **Name the file and column you want changed.**
 
 <details>
 <summary><strong>Eight skills</strong> · How scores, trends and earlier reviews work</summary>
@@ -117,14 +125,14 @@ Earlier five-part prompt scores and six-part collaboration scores have their own
 
 | What would you like to do? | Where to go |
 | --- | --- |
-| [Spot a misunderstanding and rewrite a prompt](#help) | Completed reply → Help |
-| [Get live guidance or choose a review model](#mode) | Model name → Paperclip mode |
-| [Track weekly, monthly and yearly progress](#growth) | Settings → dsh-backstitch → Learning progress |
-| [Try a different approach after repeated setbacks](#coach) | Reminder under the latest reply |
-| [Reuse a practice or turn it into memory or a skill](#notes) | Review → My practices |
-| [Check which approach saves work](#compare) | Compare |
-| [Review 30-day totals, file changes, clarifications and approvals](#history) | More |
-| [Manage local records, model access and reminders](#data) | Privacy, commands and configuration |
+| [Spot a misunderstanding and rewrite a prompt](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help) | Completed reply → Help |
+| [Get live guidance or choose a review model](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode) | Model name → Paperclip mode |
+| [Track weekly, monthly and yearly progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) | Settings → dsh-backstitch → Learning progress |
+| [Try a different approach after repeated setbacks](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#coach) | Reminder under the latest reply |
+| [Reuse a practice or turn it into memory or a skill](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#notes) | Review → My practices |
+| [Check which approach saves work](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#compare) | Compare |
+| [Review 30-day totals, file changes, clarifications and approvals](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#history) | More |
+| [Manage local records, model access and reminders](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#data) | Privacy, commands and configuration |
 
 <a name="help"></a>
 
@@ -132,12 +140,11 @@ Earlier five-part prompt scores and six-part collaboration scores have their own
 
 You said “Go ahead.” AI might change the whole spreadsheet when you meant to approve one sample row. Click **Help** to see what the model could infer, where the instructions could go wrong and what to say next time.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/repair-en-small.png">
-    <img src="assets/repair-en.png" width="715" alt="An ambiguous go-ahead could apply to the whole sheet. The suggested follow-up limits the change to one row.">
-  </picture>
-</p>
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="assets/repair-en-small.png">![An ambiguous go-ahead could apply to the whole sheet. The suggested follow-up limits the change to one row.](assets/repair-en.png)</picture>
+
+</div>
 
 Hover over an earlier reply or focus it with the keyboard. A review uses the conversation through the selected turn and saves automatically. Opening a saved review reuses it. **Help** in **Settings → dsh-backstitch → Review** targets the latest completed turn in your main chat.
 
@@ -145,12 +152,11 @@ Hover over an earlier reply or focus it with the keyboard. A review uses the con
 - **When to speak** depends on what happens next. Add a missing fact, clarify an ambiguity, stop a risky action, wait for the agreed sample or verify a result. When waiting makes sense, the rewrite is labeled **For next time**.
 - **Chance of success** appears under **See reasons for these scores**. The model estimates a high, medium or low chance of getting the original task right on the first attempt, with a reason. A clear request can still have a low chance of success when the model cannot access a required file.
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/review-en-small.png">
-    <img src="assets/review-en.png" width="677" alt="A review recommends waiting for the sample and shows a rewrite, eight collaboration scores and a task success estimate.">
-  </picture>
-</p>
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="assets/review-en-small.png">![A review recommends waiting for the sample and shows a rewrite, eight collaboration scores and a task success estimate.](assets/review-en.png)</picture>
+
+</div>
 
 <details>
 <summary>Editing, sending and retrying a review</summary>
@@ -167,7 +173,11 @@ If a response is truncated or cannot be parsed, **Edit local draft** gives you a
 
 Click the **model name → Paperclip mode** in the composer. This is off by default. Once enabled, it reviews and saves each new text message you send. Turning it off cancels queued analyses. **Help** remains available for a single turn. The same switch is in **Settings → dsh-backstitch → More**.
 
-<p align="center"><img src="assets/mode-en.png" width="260" alt="Paperclip mode settings for timely alerts, scores in chat and the analysis model."></p>
+<div align="center">
+
+![Paperclip mode settings for timely alerts, scores in chat and the analysis model.](assets/mode-en.png)
+
+</div>
 
 - **Timely alerts** flag a specific risk in your latest message. Choose **How to fix it** for a clarification you can send, or **Dismiss**. If another message would interrupt the task, the alert tells you when to speak up. An alert uses the same review request and may arrive after AI has begun the action.
 - **Show scores in chat** can be switched off independently. Scores and trends stay available in Learning progress.
@@ -217,7 +227,11 @@ In this simulation, five comparable spreadsheets were checked for each approach.
 <details>
 <summary>See the comparison and how outcomes are counted</summary>
 
-<p align="center"><img src="assets/compare-en.png" width="564" alt="Simulated results for two approaches, with 2 of 5 and 4 of 5 first passes."></p>
+<div align="center">
+
+![Simulated results for two approaches, with 2 of 5 and 4 of 5 first passes.](assets/compare-en.png)
+
+</div>
 
 Trials are grouped by task type, model and task label. Different versions of an instruction are counted separately. Check by inspection, sample comparison or tests. Record a first pass, a pass after guidance, a manual fix or unfinished work. You can complete an unchecked entry later. A plan, copy or send action alone does not count as a pass.
 

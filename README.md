@@ -1,11 +1,14 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/cover-zh-small.png">
-    <img src="assets/cover-zh.png" width="100%" alt="回形针 · dsh-backstitch — 模型在升级，你也一起进步吧！">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center"><a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4">v0.1.4</a> · <a href="#install">在线安装</a> · <a href="#growth">成长曲线</a> · <a href="#features">完整功能</a> · <a href="README.en.md">English</a></p>
+<picture><source media="(max-width: 600px)" srcset="assets/cover-zh-small.png">![回形针 · dsh-backstitch — 模型在升级，你也一起进步吧！](assets/cover-zh.png)</picture>
+
+</div>
+
+<div align="center">
+
+[v0.1.4](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4) · [在线安装](https://github.com/ye-zi-ming/dsh-backstitch#install) · [成长曲线](https://github.com/ye-zi-ming/dsh-backstitch#growth) · [完整功能](https://github.com/ye-zi-ming/dsh-backstitch#features) · [English](README.en.md)
+
+</div>
 
 **上个月要解释三遍的事，这个月能不能一句话说清？**
 
@@ -21,12 +24,12 @@
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-装好后，在任意一轮回答的复制、点赞按钮旁点 **帮帮我**，就能体验第一次复盘。也可以在 [DSH 插件市场](https://awesome-dsh-plugin.com/p/ye-zi-ming/dsh-backstitch/) 搜索 `dsh-backstitch`。市场同步期间，以上地址直接安装 GitHub 最新正式版。
+装好后，在任意一轮回答的复制、点赞按钮旁点 **帮帮我**，就能体验第一次复盘。也可以在 [DSH 插件市场](https://awesome-dsh-plugin.com/zh/p/ye-zi-ming/dsh-backstitch/) 搜索 `dsh-backstitch`。市场同步期间，以上地址直接安装 GitHub 最新正式版。
 
 <details>
 <summary><strong>DSH Web 在线安装</strong> · Windows PowerShell、macOS 和 Linux</summary>
 
-在运行 DSH 的电脑上打开终端，按系统执行一条命令。
+使用 **DSH Web** 时，在运行服务的电脑上打开终端，按系统执行一条命令。
 
 **Windows PowerShell**
 
@@ -46,10 +49,11 @@ dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releas
 
 **需要离线安装？** 下载对应的 v0.1.4 安装包。
 
-<p align="center">
-  <a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz"><img alt="下载 macOS 插件包 (.tgz)" src="assets/mac.svg" width="130"></a>
-  <a href="https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip"><img alt="下载 Windows 离线包 (.zip)" src="assets/windows.svg" width="136"></a>
-</p>
+<div align="center">
+
+[![下载 macOS 插件包 (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz) [![下载 Windows 离线包 (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip)
+
+</div>
 
 <details>
 <summary>离线安装步骤、版本升级和文件校验</summary>
@@ -83,11 +87,15 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 
 打开 **设置 → 回形针 → 学习进步**。想看自己说话有没有更准确，就选 **表达**，固定同一个评分模型，再切换 **周、月、年**。也可以选总分或其他七项能力。
 
-<p align="center"><img src="assets/progress-zh.png" width="564" alt="演示数据，表达分项的 12 周趋势，48 条记录，平均 71.2 分。"></p>
+<div align="center">
+
+![演示数据，表达分项的 12 周趋势，48 条记录，平均 71.2 分。](assets/progress-zh.png)
+
+</div>
 
 *这是 48 条模拟记录，每周 4 条。下文截图也使用演示数据。*
 
-比如图中有一周从 81 分回落到 72 分。展开 **分周期的平均分和样本数**，再到 **评分明细** 打开那周的原对话。你可能发现，几次低分都出现在同时谈两个文件、却只说「改那个」的时候。下周可以只练一件事，**每次说出文件名和要改的那一列**。
+图中「表达」的周均分在第 8 周达到 81 分，第 9 周回落到 72 分。展开 **分周期的平均分和样本数**，再到 **评分明细** 打开那周的原对话。你可能发现，几次低分都出现在同时谈两个文件、却只说「改那个」的时候。下周可以只练一件事，**每次说出文件名和要改的那一列**。
 
 <details>
 <summary><strong>八项评分</strong> · 分数怎么算，哪些记录会进入曲线？</summary>
@@ -117,14 +125,14 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 
 | 我现在想做什么 | 去哪里 |
 | --- | --- |
-| [看一句话哪里容易被误解，直接改写](#help) | 回答下方 → 帮帮我 |
-| [边聊边提醒，单独选分析模型](#mode) | 输入框右侧的模型名称 → 回形针模式 |
-| [按周、月、年看自己如何进步](#growth) | 设置 → 回形针 → 学习进步 |
-| [反复报错、返工时换个做法](#coach) | 最新一轮回答下方的提醒 |
-| [保存和复用经验，写入记忆或做成 Skill](#notes) | 复盘 → 我的经验 |
-| [验证哪种做法更有效](#compare) | 做法对比 |
-| [查 30 天统计、文件变化、重新说明和审批](#history) | 更多 |
-| [看模型会收到什么，管理本地数据和提醒](#data) | 模型与隐私、命令和配置 |
+| [看一句话哪里容易被误解，直接改写](https://github.com/ye-zi-ming/dsh-backstitch#help) | 回答下方 → 帮帮我 |
+| [边聊边提醒，单独选分析模型](https://github.com/ye-zi-ming/dsh-backstitch#mode) | 输入框右侧的模型名称 → 回形针模式 |
+| [按周、月、年看自己如何进步](https://github.com/ye-zi-ming/dsh-backstitch#growth) | 设置 → 回形针 → 学习进步 |
+| [反复报错、返工时换个做法](https://github.com/ye-zi-ming/dsh-backstitch#coach) | 最新一轮回答下方的提醒 |
+| [保存和复用经验，写入记忆或做成 Skill](https://github.com/ye-zi-ming/dsh-backstitch#notes) | 复盘 → 我的经验 |
+| [验证哪种做法更有效](https://github.com/ye-zi-ming/dsh-backstitch#compare) | 做法对比 |
+| [查 30 天统计、文件变化、重新说明和审批](https://github.com/ye-zi-ming/dsh-backstitch#history) | 更多 |
+| [看模型会收到什么，管理本地数据和提醒](https://github.com/ye-zi-ming/dsh-backstitch#data) | 模型与隐私、命令和配置 |
 
 <a name="help"></a>
 
@@ -132,12 +140,11 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 
 你说「就这么改」，AI 可能准备改整张表，而你只想先看一行。点 **帮帮我**，看它可能怎样理解、哪里容易走偏，以及下次遇到类似问题怎么判断。
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/repair-zh-small.png">
-    <img src="assets/repair-zh.png" width="715" alt="回形针发现「就这么改」有歧义，建议先只改第一行，确认后再处理其余行。">
-  </picture>
-</p>
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="assets/repair-zh-small.png">![回形针发现「就这么改」有歧义，建议先只改第一行，确认后再处理其余行。](assets/repair-zh.png)</picture>
+
+</div>
 
 在任意已完成的回答下都能点。旧回答移入鼠标或用键盘聚焦即可。复盘只读到选中的这一轮，结果自动保存。已有分析会直接打开。在 **设置 → 回形针 → 复盘** 点 **帮帮我**，定位的是主会话最近结束的一轮。
 
@@ -145,12 +152,11 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 - **何时开口** 有五种建议。缺材料就补充，有歧义先澄清，正准备改错文件要叫停，已经按约定试做就等待，样例出来后再核验。等待时仍能看「下次可用」的改写。
 - **成功把握** 在 **查看评分依据** 中显示。分析模型根据原提示词、任务难度和执行条件，估计一次答对或做成的把握，给出高、中、低和理由。协作分很高时，缺少必要文件仍可能让成功把握很低。
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/review-zh-small.png">
-    <img src="assets/review-zh.png" width="677" alt="第 3 轮复盘示例。回形针建议等待第一行样例，并给出下次可用的提示词、八项协作评分和成功把握。">
-  </picture>
-</p>
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="assets/review-zh-small.png">![第 3 轮复盘示例。回形针建议等待第一行样例，并给出下次可用的提示词、八项协作评分和成功把握。](assets/review-zh.png)</picture>
+
+</div>
 
 <details>
 <summary>改写、提交与失败重试</summary>
@@ -167,7 +173,11 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 
 点输入框右侧的 **模型名称 → 回形针模式**。默认关闭。开启后，每条新发的文字消息都会自动分析、保存。关闭时取消排队中的分析，单次 **帮帮我** 仍可用。也可以在 **设置 → 回形针 → 更多** 切换。
 
-<p align="center"><img src="assets/mode-zh.png" width="260" alt="回形针模式设置，包含及时纠偏、对话中显示评分和分析模型。"></p>
+<div align="center">
+
+![回形针模式设置，包含及时纠偏、对话中显示评分和分析模型。](assets/mode-zh.png)
+
+</div>
 
 - **及时纠偏** 在最新消息可能导致误操作时给出提示。点 **怎么补救** 看可发的澄清句，或选 **忽略这次**。适合等待时会告诉你什么时候再开口。提醒复用本次分析结果，可能晚于 AI 的操作。
 - **对话中显示评分** 可单独关闭。分数和趋势仍能在学习进步里看。
@@ -217,7 +227,11 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 <details>
 <summary>看对比截图和验收规则</summary>
 
-<p align="center"><img src="assets/compare-zh.png" width="564" alt="演示数据，平常做法和先试一行分别有 2/5 和 4/5 一次通过。"></p>
+<div align="center">
+
+![演示数据，平常做法和先试一行分别有 2/5 和 4/5 一次通过。](assets/compare-zh.png)
+
+</div>
 
 任务类型、模型和任务标签相同的试用归为一组，不同指令版本分开统计。用人工检查、样例对照或运行测试验收，记录 **一次通过、补充后通过、亲自补改、未完成**。未验收的任务可稍后补填。复制、提交或计划本身都不算通过。
 
