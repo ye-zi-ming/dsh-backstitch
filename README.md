@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[v0.1.4](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4) · [在线安装](https://github.com/ye-zi-ming/dsh-backstitch#install) · [成长曲线](https://github.com/ye-zi-ming/dsh-backstitch#growth) · [完整功能](https://github.com/ye-zi-ming/dsh-backstitch#features) · [English](README.en.md)
+[v0.1.5](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [在线安装](https://github.com/ye-zi-ming/dsh-backstitch#install) · [成长曲线](https://github.com/ye-zi-ming/dsh-backstitch#growth) · [完整功能](https://github.com/ye-zi-ming/dsh-backstitch#features) · [English](README.en.md)
 
 </div>
 
@@ -15,6 +15,8 @@
 回形针是 DeepSeek Harness（DSH）里的 AI 协作教练。它帮你看懂 AI 可能怎样理解你的话，给出一句可以直接用的改写。用成长曲线回看你怎么提问、拆任务和纠偏，再用验收记录看看哪些做法真的省下了返工。
 
 <a name="install"></a>
+
+**v0.1.5 新增**　发送前点 **增强**，同一次请求就能看到原稿分数和改写建议。直接采用后，回形针沿用原稿评分，省去一次复盘请求。[看看怎么用](https://github.com/ye-zi-ming/dsh-backstitch#mode)
 
 ## 在线安装
 
@@ -47,11 +49,11 @@ dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releas
 
 </details>
 
-**需要离线安装？** 下载对应的 v0.1.4 安装包。
+**需要离线安装？** 下载对应的 v0.1.5 安装包。
 
 <div align="center">
 
-[![下载 macOS 插件包 (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz) [![下载 Windows 离线包 (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip)
+[![下载 macOS 插件包 (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) [![下载 Windows 离线包 (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip)
 
 </div>
 
@@ -60,24 +62,24 @@ dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releas
 
 | 系统 | 下载后怎么做 |
 | --- | --- |
-| [macOS · 下载插件包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz) | 保留 `.tgz` 文件。在 Finder 选中文件，按 `⌥⌘C` 复制完整路径。 |
-| [Windows · 下载离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip) | 右键选「全部解压」，打开 `START.html`，点 **复制安装地址**。保留里面的 `.tgz`。 |
+| [macOS · 下载插件包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) | 保留 `.tgz` 文件。在 Finder 选中文件，按 `⌥⌘C` 复制完整路径。 |
+| [Windows · 下载离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) | 右键选「全部解压」，打开 `START.html`，点 **复制安装地址**。保留里面的 `.tgz`。 |
 
 将地址粘贴到 **插件 → 添加插件 → 包名或地址**，点 **安装 → 立即启用**。Windows 手动复制路径时，去掉两端的双引号。Mac 浏览器若自动解压了文件，可以直接用上面的在线地址。
 
 Web 版离线安装时，进入存放 `.tgz` 的目录，按系统执行一条命令。
 
 ```powershell
-dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.4.tgz" -ErrorAction Stop).Path.Replace('\','/'))
+dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.5.tgz" -ErrorAction Stop).Path.Replace('\','/'))
 ```
 
 ```sh
-dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
+dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
 ```
 
 升级前先完成手头的任务。市场显示 **更新** 时可以直接更新。通过链接或本地包安装的插件，若 DSH 提示已安装，按提示先卸载旧插件再添加新版。升级后完全退出并重开 DSH，macOS 可按 `⌘Q`，Windows 可从系统托盘退出。回形针的本地记录独立存放。
 
-[下载 SHA-256 校验值](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/SHA256SUMS) · [全部发行文件](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4)
+[下载 SHA-256 校验值](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/SHA256SUMS) · [全部发行文件](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5)
 
 </details>
 
@@ -126,7 +128,7 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 | 我现在想做什么 | 去哪里 |
 | --- | --- |
 | [看一句话哪里容易被误解，直接改写](https://github.com/ye-zi-ming/dsh-backstitch#help) | 回答下方 → 帮帮我 |
-| [边聊边提醒，单独选分析模型](https://github.com/ye-zi-ming/dsh-backstitch#mode) | 输入框右侧的模型名称 → 回形针模式 |
+| [增强提示词、显示评分、及时纠偏和选择分析模型](https://github.com/ye-zi-ming/dsh-backstitch#mode) | 输入框右侧的模型名称 → 回形针模式 |
 | [按周、月、年看自己如何进步](https://github.com/ye-zi-ming/dsh-backstitch#growth) | 设置 → 回形针 → 学习进步 |
 | [反复报错、返工时换个做法](https://github.com/ye-zi-ming/dsh-backstitch#coach) | 最新一轮回答下方的提醒 |
 | [保存和复用经验，写入记忆或做成 Skill](https://github.com/ye-zi-ming/dsh-backstitch#notes) | 复盘 → 我的经验 |
@@ -171,17 +173,26 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 
 ### 回形针模式 · 在可能跑偏时提醒你
 
-点输入框右侧的 **模型名称 → 回形针模式**。默认关闭。开启后，每条新发的文字消息都会自动分析、保存。关闭时取消排队中的分析，单次 **帮帮我** 仍可用。也可以在 **设置 → 回形针 → 更多** 切换。
+点输入框右侧的 **模型名称 → 回形针模式**。默认关闭，点一下即可切换。首次开启后，及时纠偏、对话评分和提示词增强默认打开，之后记住各项选择。关闭时取消排队中的分析，单次 **帮帮我** 仍可用。也可以在 **设置 → 回形针 → 更多** 切换。
 
 <div align="center">
 
-![回形针模式设置，包含及时纠偏、对话中显示评分和分析模型。](assets/mode-zh.png)
+![回形针模式设置，包含及时纠偏、对话中显示评分、提示词增强和分析模型。](assets/mode-zh.png)
 
 </div>
 
 - **及时纠偏** 在最新消息可能导致误操作时给出提示。点 **怎么补救** 看可发的澄清句，或选 **忽略这次**。适合等待时会告诉你什么时候再开口。提醒复用本次分析结果，可能晚于 AI 的操作。
-- **对话中显示评分** 可单独关闭。分数和趋势仍能在学习进步里看。
+- **对话中显示评分** 在回答下方直接给出分数，点开可看依据。分析尚未完成、信息不足、超时、被截断或评分不完整时，会显示对应状态。缺失的分数不计为零。关闭显示后，**帮帮我** 和 **学习进步** 仍可看分。
+- **提示词增强** 在输入框的模型名称旁显示 **增强**。点一下，先读原稿短评，再决定是否替换。可编辑、复制或保留原稿，替换后仍由你发送。
 - **分析模型** 默认跟随会话，也可以另选一个模型做复盘。新模型用于之后的分析。需要接入其他服务时，先到 **DSH 设置 → 模型 → 添加模型提供商**，也可用自定义模型 API，再回来刷新列表并保存。
+
+<div align="center">
+
+![增强提示词时一次查看原稿评分、短评和可编辑的增强稿。](assets/enhance-zh.png)
+
+</div>
+
+**自己的进步，按自己的原话算。** 只看预览不会增加成长记录。若本对话下一条消息原样采用最新增强稿，发送后只存一次**原稿评分**，再次点 **帮帮我** 可直接看。若改过再发，则按最终文字分析。为避免重复消耗，未返回有效分数时不会静默重试。
 
 <a name="coach"></a>
 
@@ -258,7 +269,7 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
 
 ### 模型与隐私
 
-新分析和主动补评会把截至目标消息或轮次的最近对话发给所选分析模型。回形针模式开启时每条新消息都会触发分析。云端服务可能收费。仅需本地记录时，关闭回形针模式，用 **自己写** 保存。反复受阻的本地计数无需模型。
+新分析和主动补评会把截至目标消息或轮次的最近对话发给所选分析模型。回形针模式会分析新消息，原样采用增强稿时复用原稿分析。点增强只发送当前普通文字草稿，不附带对话历史和附件。增强本身与正常聊天仍可能收费。模型支持时，仅为回形针的请求关闭深度推理，不影响主对话。云端服务可能收费。仅需本地记录时，关闭回形针模式，用 **自己写** 保存。反复受阻的本地计数无需模型。
 
 <details>
 <summary>发送范围、本地文件、命令和配置</summary>

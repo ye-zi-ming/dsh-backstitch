@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[v0.1.4](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4) · [Install](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#install) · [Progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) · [All features](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#features) · [简体中文](README.md)
+[v0.1.5](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [Install](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#install) · [Progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) · [All features](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#features) · [简体中文](README.md)
 
 </div>
 
@@ -15,6 +15,8 @@
 dsh-backstitch is an AI collaboration coach for DeepSeek Harness (DSH). It shows how AI may interpret your words and gives you a clearer version to try. Over time, your scores and checked results help you see which changes to your requests, planning and feedback save you work.
 
 <a name="install"></a>
+
+**New in v0.1.5**　Click **Enhance** before sending to get a score for your original words and a suggested rewrite in one request. Send it unchanged to save a second review call. [See how it works](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode)
 
 ## Install online
 
@@ -47,11 +49,11 @@ Restart the service with the `web` profile and refresh the page. Desktop and Web
 
 </details>
 
-**Need an offline copy?** Download v0.1.4 for your system.
+**Need an offline copy?** Download v0.1.5 for your system.
 
 <div align="center">
 
-[![Download for macOS (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz) [![Download for Windows (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip)
+[![Download for macOS (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) [![Download for Windows (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip)
 
 </div>
 
@@ -60,24 +62,24 @@ Restart the service with the `web` profile and refresh the page. Desktop and Web
 
 | Platform | After downloading |
 | --- | --- |
-| [macOS · Plugin package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4.tgz) | Keep the `.tgz` intact. Select it in Finder and press `⌥⌘C` to copy its full path. |
-| [Windows · Offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/dsh-backstitch-0.1.4-Windows.zip) | Right-click the ZIP, select **Extract All**, open `START.html` and choose **Copy address**. Keep the `.tgz` inside. |
+| [macOS · Plugin package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) | Keep the `.tgz` intact. Select it in Finder and press `⌥⌘C` to copy its full path. |
+| [Windows · Offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) | Right-click the ZIP, select **Extract All**, open `START.html` and choose **Copy address**. Keep the `.tgz` inside. |
 
 Paste the path into **Plugins → Add plugin → Package name or address**. Select **Install → Enable now**. Remove surrounding quotation marks if you copy a Windows path manually. If your Mac browser expands the archive, use the online link above.
 
 For DSH Web, open a terminal in the folder containing the `.tgz` and run the command for your system.
 
 ```powershell
-dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.4.tgz" -ErrorAction Stop).Path.Replace('\','/'))
+dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.5.tgz" -ErrorAction Stop).Path.Replace('\','/'))
 ```
 
 ```sh
-dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.4.tgz"
+dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
 ```
 
 Finish running tasks before upgrading. Use **Update** when the market offers it. If DSH asks you to remove a previous URL or file installation, uninstall the earlier plugin before adding the new one. Your local records are stored separately. Quit and reopen DSH after upgrading. Use `⌘Q` on macOS or exit from the system tray on Windows.
 
-[SHA-256 checksums](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.4/SHA256SUMS) · [All release files](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.4)
+[SHA-256 checksums](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/SHA256SUMS) · [All release files](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5)
 
 </details>
 
@@ -126,7 +128,7 @@ Earlier five-part prompt scores and six-part collaboration scores have their own
 | What would you like to do? | Where to go |
 | --- | --- |
 | [Spot a misunderstanding and rewrite a prompt](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help) | Completed reply → Help |
-| [Get live guidance or choose a review model](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode) | Model name → Paperclip mode |
+| [Enhance drafts, see scores and alerts, or choose a review model](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode) | Model name → Paperclip mode |
 | [Track weekly, monthly and yearly progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) | Settings → dsh-backstitch → Learning progress |
 | [Try a different approach after repeated setbacks](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#coach) | Reminder under the latest reply |
 | [Reuse a practice or turn it into memory or a skill](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#notes) | Review → My practices |
@@ -171,17 +173,26 @@ If a response is truncated or cannot be parsed, **Edit local draft** gives you a
 
 ### Paperclip mode · Get help while you work
 
-Click the **model name → Paperclip mode** in the composer. This is off by default. Once enabled, it reviews and saves each new text message you send. Turning it off cancels queued analyses. **Help** remains available for a single turn. The same switch is in **Settings → dsh-backstitch → More**.
+Click the **model name → Paperclip mode** in the composer. The mode starts off. A single click turns it on. All three options start enabled and remember your choices. Turning it off cancels queued analyses. **Help** remains available for a single turn. The same switch is in **Settings → dsh-backstitch → More**.
 
 <div align="center">
 
-![Paperclip mode settings for timely alerts, scores in chat and the analysis model.](assets/mode-en.png)
+![Paperclip mode settings for timely alerts, scores in chat, prompt enhancement and the analysis model.](assets/mode-en.png)
 
 </div>
 
 - **Timely alerts** flag a specific risk in your latest message. Choose **How to fix it** for a clarification you can send, or **Dismiss**. If another message would interrupt the task, the alert tells you when to speak up. An alert uses the same review request and may arrive after AI has begun the action.
-- **Show scores in chat** can be switched off independently. Scores and trends stay available in Learning progress.
+- **Show scores in chat** puts a score below each completed reply. Click to see the evidence. You can also see when scoring is pending, lacks evidence, times out, or ends with an incomplete response. Missing scores never count as zero. **Help** and **Learning progress** still work with inline scores off.
+- **Prompt enhancement** adds **Enhance** beside the model selector. Check the feedback on your initial wording. Edit, copy or apply the suggestion, or keep your original. You choose when to send.
 - **Analysis model** follows the current chat by default. Select another model to review future messages. To connect a new service, add a provider or custom model API in DSH model settings, then refresh the list and save your choice.
+
+<div align="center">
+
+![Review the original score, read the feedback and edit the enhanced draft in a single preview.](assets/enhance-en.png)
+
+</div>
+
+**Track your own progress.** Previews stay out of the chart. When the next message in this chat matches the latest suggestion, Paperclip records the **Original draft** score once and **Help** opens that same review. If you edit before sending, your final wording is assessed instead. Missing scores never trigger automatic retries.
 
 <a name="coach"></a>
 
@@ -258,7 +269,7 @@ With a model label and at least three checked tasks per approach, the plugin sho
 
 ### Models and privacy
 
-New analyses and requested reassessments send recent conversation text through the chosen message or turn to the selected analysis model. Paperclip mode does this for each new text message. Cloud charges may apply. For local notes, turn off Paperclip mode and choose **Write it myself**. Local counts of repeated setbacks require no model call.
+New analyses and requested reassessments send recent conversation text through the chosen message or turn to the selected analysis model. Paperclip mode reviews new text messages, reusing the original assessment when you send the suggestion unchanged. Enhance sends only the current plain-text draft, without attachments or chat history. Enhancement and regular chat may still use credits. Where supported, Paperclip turns off extended reasoning only for its own calls. Cloud charges may apply. For local notes, turn off Paperclip mode and choose **Write it myself**. Local counts of repeated setbacks require no model call.
 
 <details>
 <summary>What gets sent, storage, commands and configuration</summary>
