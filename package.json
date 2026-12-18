@@ -1,13 +1,13 @@
 {
   "name": "dsh-backstitch",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "Zi-Ming Ye",
     "url": "https://github.com/ye-zi-ming"
   },
-  "description": "A collaboration coach for DeepSeek Harness. Review any turn with a model of your choice, adjust how you ask and verify, and compare task outcomes.",
+  "description": "Review how you work with AI in DeepSeek Harness. Use Help to see collaboration scores, try a concrete change and track your progress.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ye-zi-ming/dsh-backstitch.git"
@@ -56,7 +56,8 @@
       "immediately": true,
       "inject": [
         "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-conversation"
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection"
       ]
     }
   }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "dsh-backstitch",
-    "description": "See where you stepped in or clarified a request. Try a different prompt, smaller step or check. Review any turn manually or with a separate model and compare outcomes.",
+    "description": "Choose Help to see how AI might read your words, when to clarify and when to wait. Turn on Paperclip mode in the model menu to analyze new messages and track eight collaboration skills.",
     "detail": "README.en.md"
   }
 }
