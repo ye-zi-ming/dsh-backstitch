@@ -2,307 +2,189 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/cover-zh-small.png">![回形针 · dsh-backstitch — 模型在升级，你也一起进步吧！](assets/cover-zh.png)</picture>
 
-</div>
-
-<div align="center">
-
-[v0.1.5](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [在线安装](https://github.com/ye-zi-ming/dsh-backstitch#install) · [成长曲线](https://github.com/ye-zi-ming/dsh-backstitch#growth) · [完整功能](https://github.com/ye-zi-ming/dsh-backstitch#features) · [English](README.en.md)
+[安装](https://github.com/ye-zi-ming/dsh-backstitch#install) · [怎么用](https://github.com/ye-zi-ming/dsh-backstitch#help) · [看进步](https://github.com/ye-zi-ming/dsh-backstitch#growth) · [手册](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md) · [English](README.en.md)
 
 </div>
 
-**上个月要解释三遍的事，这个月能不能一句话说清？**
+## AI 又理解错了，下一句该怎么说？
 
-回形针是 DeepSeek Harness（DSH）里的 AI 协作教练。它帮你看懂 AI 可能怎样理解你的话，给出一句可以直接用的改写。用成长曲线回看你怎么提问、拆任务和纠偏，再用验收记录看看哪些做法真的省下了返工。
+你想知道哪天**发货**，只说了「列出日期」。AI 交来一张整齐的表，填的却全是**报价日**。
+
+**回形针**是 DeepSeek Harness（DSH）里的 AI 协作教练。它帮你找出哪里容易被误解，给出一句能直接补发的话，再教你怎么检查结果。回看成长曲线，你还能发现自己在哪些地方少走了弯路。
+
+| 你现在想做什么 | 从这里开始 |
+| --- | --- |
+| 已经收到回答，感觉哪里不对 | 回答下方点 [帮帮我](https://github.com/ye-zi-ming/dsh-backstitch#help)，只看这一轮 |
+| 还没发送，想先把话说清楚 | 打开 [回形针模式](https://github.com/ye-zi-ming/dsh-backstitch#mode)，点输入框里的 **增强** |
+| 想知道自己有没有进步 | 打开 [学习进步](https://github.com/ye-zi-ming/dsh-backstitch#growth)，看分数和原对话 |
 
 <a name="install"></a>
 
-**v0.1.5 新增**　发送前点 **增强**，同一次请求就能看到原稿分数和改写建议。直接采用后，回形针沿用原稿评分，省去一次复盘请求。[看看怎么用](https://github.com/ye-zi-ming/dsh-backstitch#mode)
+## 安装到 DSH
 
-## 在线安装
+**还没装 DSH？** 先从 [DeepSeek 官网](https://www.deepseek.com/zh/download/) 下载 Windows 或 macOS 桌面版，打开后试着发一句话。能收到 AI 回复，就可以装回形针了。已装好插件的读者可以[直接做练习](https://github.com/ye-zi-ming/dsh-backstitch#help)。
 
-**macOS 和 Windows 都用这个地址。** 在 DSH 桌面版打开 **插件 → 添加插件**，复制下面一整行，粘贴到 **包名或地址**，点 **安装 → 立即启用**。
+1. 打开 DSH 桌面版，在左侧点 **插件**，再点右上角 **添加插件**。
+2. 复制下面一整行，粘贴到 **包名或地址**。Windows 和 Mac 通用。也可以右键或长按[安装链接](https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz)，选择复制链接。
 
 ```text
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-装好后，在任意一轮回答的复制、点赞按钮旁点 **帮帮我**，就能体验第一次复盘。也可以在 [DSH 插件市场](https://awesome-dsh-plugin.com/zh/p/ye-zi-ming/dsh-backstitch/) 搜索 `dsh-backstitch`。市场同步期间，以上地址直接安装 GitHub 最新正式版。
+3. 核对地址来自本项目，点 **安装 → 立即启用**。回到插件列表，找到 **回形针**，确认右侧开关已打开。
 
-<details>
-<summary><strong>DSH Web 在线安装</strong> · Windows PowerShell、macOS 和 Linux</summary>
+<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-zh-small.png">![插件列表中的回形针。右侧开关打开表示插件已启用。](assets/first-enabled-zh.png)</picture>
 
-使用 **DSH Web** 时，在运行服务的电脑上打开终端，按系统执行一条命令。
+**装好就能用「帮帮我」。** 「回形针模式」是另一个开关，默认关闭。先试一轮，不用改设置。
 
-**Windows PowerShell**
-
-```powershell
-dsh.cmd plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
-```
-
-**macOS / Linux**
-
-```sh
-dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
-```
-
-用 `web` 配置重启 DSH 服务，再刷新页面。桌面版和 Web 版分别安装，分别保存记录。桌面版自带运行环境。插件兼容 DSH `^0.3.0-rc.2`、Node.js `^22.19.0 || >=24.0.0`。
-
-</details>
-
-**需要离线安装？** 下载对应的 v0.1.5 安装包。
-
-<div align="center">
-
-[![下载 macOS 插件包 (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) [![下载 Windows 离线包 (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip)
-
-</div>
-
-<details>
-<summary>离线安装步骤、版本升级和文件校验</summary>
-
-| 系统 | 下载后怎么做 |
-| --- | --- |
-| [macOS · 下载插件包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) | 保留 `.tgz` 文件。在 Finder 选中文件，按 `⌥⌘C` 复制完整路径。 |
-| [Windows · 下载离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) | 右键选「全部解压」，打开 `START.html`，点 **复制安装地址**。保留里面的 `.tgz`。 |
-
-将地址粘贴到 **插件 → 添加插件 → 包名或地址**，点 **安装 → 立即启用**。Windows 手动复制路径时，去掉两端的双引号。Mac 浏览器若自动解压了文件，可以直接用上面的在线地址。
-
-Web 版离线安装时，进入存放 `.tgz` 的目录，按系统执行一条命令。
-
-```powershell
-dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.5.tgz" -ErrorAction Stop).Path.Replace('\','/'))
-```
-
-```sh
-dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
-```
-
-升级前先完成手头的任务。市场显示 **更新** 时可以直接更新。通过链接或本地包安装的插件，若 DSH 提示已安装，按提示先卸载旧插件再添加新版。升级后完全退出并重开 DSH，macOS 可按 `⌘Q`，Windows 可从系统托盘退出。回形针的本地记录独立存放。
-
-[下载 SHA-256 校验值](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/SHA256SUMS) · [全部发行文件](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5)
-
-</details>
-
-<a name="growth"></a>
-
-## 看见自己怎么进步
-
-打开 **设置 → 回形针 → 学习进步**。想看自己说话有没有更准确，就选 **表达**，固定同一个评分模型，再切换 **周、月、年**。也可以选总分或其他七项能力。
-
-<div align="center">
-
-![演示数据，表达分项的 12 周趋势，48 条记录，平均 71.2 分。](assets/progress-zh.png)
-
-</div>
-
-*这是 48 条模拟记录，每周 4 条。下文截图也使用演示数据。*
-
-图中「表达」的周均分在第 8 周达到 81 分，第 9 周回落到 72 分。展开 **分周期的平均分和样本数**，再到 **评分明细** 打开那周的原对话。你可能发现，几次低分都出现在同时谈两个文件、却只说「改那个」的时候。下周可以只练一件事，**每次说出文件名和要改的那一列**。
-
-<details>
-<summary><strong>八项评分</strong> · 分数怎么算，哪些记录会进入曲线？</summary>
-
-| 能力 | 权重 | 回看这一轮时，问问自己 |
-| --- | ---: | --- |
-| 意图 | 20% | 我想让 AI 交付什么结果？ |
-| 信息 | 15% | 结合前文，它还缺什么材料？ |
-| 逻辑 | 15% | 要求有冲突时，哪一条优先？ |
-| 表达 | 15% | 我说的「那个」能唯一确定对象吗？ |
-| 规划 | 10% | 哪一步值得先试一个样例？ |
-| 节奏 | 10% | 现在发消息能改变下一步吗？等到什么时候再说？ |
-| 纠偏 | 10% | 实际结果和预期差在哪儿？ |
-| 认知 | 5% | AI 能看到什么？哪些结论需要我核实？ |
-
-每个适用项给 0 至 100 的整数分，总分按适用项权重折算，保留一位小数。例如只有意图和信息适用，分别是 91 和 73 分，总分为 `(91 × 20 + 73 × 15) ÷ 35 ≈ 83.3`。没有机会表现的项目跳过。寒暄可以保留改写，跳过评分。
-
-按本机日历查看最近 12 周、12 个月或最多 6 年。周一开始新一周。每个点只平均当期有该项分数的记录，缺数据的时期留空。可以按分析模型筛选。展开分数看具体依据、评分时间、模型，记录关联了对话时可跳回原会话。
-
-早期的五项提示词评分和六项协作评分单独保留。打开旧轮可选 **按新标准重评**。缺项时可点 **重试评分**、**AI 改写** 或 **评估成功把握**。补评和补写会再请求分析模型，记录仍归在原来那一轮。
-
-</details>
-
-<a name="features"></a>
-
-## 完整功能
-
-| 我现在想做什么 | 去哪里 |
-| --- | --- |
-| [看一句话哪里容易被误解，直接改写](https://github.com/ye-zi-ming/dsh-backstitch#help) | 回答下方 → 帮帮我 |
-| [增强提示词、显示评分、及时纠偏和选择分析模型](https://github.com/ye-zi-ming/dsh-backstitch#mode) | 输入框右侧的模型名称 → 回形针模式 |
-| [按周、月、年看自己如何进步](https://github.com/ye-zi-ming/dsh-backstitch#growth) | 设置 → 回形针 → 学习进步 |
-| [反复报错、返工时换个做法](https://github.com/ye-zi-ming/dsh-backstitch#coach) | 最新一轮回答下方的提醒 |
-| [保存和复用经验，写入记忆或做成 Skill](https://github.com/ye-zi-ming/dsh-backstitch#notes) | 复盘 → 我的经验 |
-| [验证哪种做法更有效](https://github.com/ye-zi-ming/dsh-backstitch#compare) | 做法对比 |
-| [查 30 天统计、文件变化、重新说明和审批](https://github.com/ye-zi-ming/dsh-backstitch#history) | 更多 |
-| [看模型会收到什么，管理本地数据和提醒](https://github.com/ye-zi-ming/dsh-backstitch#data) | 模型与隐私、命令和配置 |
+[看安装步骤图](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#install) · [Windows 离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) · [macOS 安装包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) · [Web 版和升级方法](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#other-install)
 
 <a name="help"></a>
 
-### 帮帮我 · 一次看懂一轮对话
+## 第一次怎么用 · 让 AI 把日期填对
 
-你说「就这么改」，AI 可能准备改整张表，而你只想先看一行。点 **帮帮我**，看它可能怎样理解、哪里容易走偏，以及下次遇到类似问题怎么判断。
+这次练习只做一件事，**把含糊的词说具体**。下图用虚构数据演示，蓝框标出要点的按钮。无需上传文件。AI 分析可能消耗额度，回答和分数会因模型而异。
 
-<div align="center">
+### 1　复制这段话，发给 AI
 
-<picture><source media="(max-width: 600px)" srcset="assets/repair-zh-small.png">![回形针发现「就这么改」有歧义，建议先只改第一行，确认后再处理其余行。](assets/repair-zh.png)</picture>
+在 DSH 点 **新会话**。假设你要给活动订杯子，最关心哪天发货。把下面的文字粘贴进去，点发送。
 
-</div>
+```text
+帮我把这两家店的报价做成表格，
+列出店名、单价和日期。
+青禾店：杯子每个 18 元，
+3 月 2 日报价，3 月 7 日发货。
+白帆店：杯子每个 16 元，
+3 月 3 日报价，没说哪天发货。
+```
 
-在任意已完成的回答下都能点。旧回答移入鼠标或用键盘聚焦即可。复盘只读到选中的这一轮，结果自动保存。已有分析会直接打开。在 **设置 → 回形针 → 复盘** 点 **帮帮我**，定位的是主会话最近结束的一轮。
+### 2　回答结束后，点「帮帮我」
 
-- **AI 改写** 保留原意，给你另一种说法。先点 **修改 → 保存** 可以调整措辞。**复制** 只取文字，**复制并提交** 会把它作为新消息发回当前对话。输入框里的草稿、引用和附件会保留。
-- **何时开口** 有五种建议。缺材料就补充，有歧义先澄清，正准备改错文件要叫停，已经按约定试做就等待，样例出来后再核验。等待时仍能看「下次可用」的改写。
-- **成功把握** 在 **查看评分依据** 中显示。分析模型根据原提示词、任务难度和执行条件，估计一次答对或做成的把握，给出高、中、低和理由。协作分很高时，缺少必要文件仍可能让成功把握很低。
+把鼠标移到回答下方，找复制、点赞旁边的**两颗星**。窗口较窄时，只显示图标。以前的回答也能这样看。
 
-<div align="center">
+<picture><source media="(max-width: 600px)" srcset="assets/first-help-zh-small.png">![示例中 AI 把 3 月 2 日和 3 月 3 日当成了日期。蓝框里是回答下方的帮帮我。](assets/first-help-zh.png)</picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/review-zh-small.png">![第 3 轮复盘示例。回形针建议等待第一行样例，并给出下次可用的提示词、八项协作评分和成功把握。](assets/review-zh.png)</picture>
+看一眼「日期」列。这里的 3 月 2 日和 3 月 3 日是报价日。AI 要是已经分清两种日期，就直接去[第 4 步核对](https://github.com/ye-zi-ming/dsh-backstitch#check)。如果它反问你要哪种日期，回一句「发货日，没写的标待确认」就够了。
 
-</div>
+### 3　先读原因，再选一句补救的话
 
-<details>
-<summary>改写、提交与失败重试</summary>
+看卡片里的 **AI 可能怎么理解** 和 **AI 改写**。这次需要补充两点，日期指发货日，缺少的信息不要猜。
 
-卡片显示保存状态和轮次。点 **关闭** 或在卡片内按 `Esc` 保留记录。提交前会核对笔记版本、当前主会话和发送权限。切换会话、只读或记录已被改动时，先核对最新内容。提交结果不确定时，先看对话末尾，避免重复发送。
+<picture><source media="(max-width: 600px)" srcset="assets/first-review-zh-small.png">![复盘卡解释了两种日期的区别，并给出补充说明。复制并提交会直接发出这句话。](assets/first-review-zh.png)</picture>
 
-模型答复被截断或格式不完整时，**编辑本地草稿** 可以从本地例句起步，改好再保存。已有可用建议但缺少评分时，仍能使用建议。
+- 想先改两个字，点 **复制**，粘贴到输入框，改好后自己发。
+- 建议正合适，点 **复制并提交**，这句话会**立即发到当前对话**，不用再点发送。
+- 只想看看，点 **关闭**。分析已经保存，「写入记忆」和「做成 Skill」都可以跳过。
 
-</details>
+还没发补充说明，又觉得卡片里的建议不合用？把下面这句发到原对话即可。
+
+```text
+请把「日期」改成「发货日」。
+只用我提供的信息，
+没说发货日的填「待确认」，
+不要用报价日代替。
+```
+
+<a name="check"></a>
+
+### 4　核对两格，就知道改对没有
+
+| 店名 | 单价 | 发货日 |
+| --- | --- | --- |
+| 青禾店 | 18 元 | **3 月 7 日** |
+| 白帆店 | 16 元 | **待确认** |
+
+青禾店写的是发货日，白帆店没有凭空多出日期。两格都对，就可以收工了。下次可以一开始就说「列出店名、单价、发货日，没写的标待确认」。
+
+> **记住这一招**　给 AI 一个准确的列名，再告诉它缺了怎么办。做报销单时，试着把「金额」说成「实付金额」。做日程时，把「时间」说成「会议开始时间」。
 
 <a name="mode"></a>
 
-### 回形针模式 · 在可能跑偏时提醒你
+## 发送前怎么用 · 写一条可以直接发群里的通知
 
-点输入框右侧的 **模型名称 → 回形针模式**。默认关闭，点一下即可切换。首次开启后，及时纠偏、对话评分和提示词增强默认打开，之后记住各项选择。关闭时取消排队中的分析，单次 **帮帮我** 仍可用。也可以在 **设置 → 回形针 → 更多** 切换。
+**想让回形针自动检查新消息时，再打开这个模式。** 开启后会自动分析新消息，可能消耗模型额度。只想偶尔复盘，可以一直用上面的「帮帮我」。
 
-<div align="center">
+### 1　点输入框右下方的模型名称
 
-![回形针模式设置，包含及时纠偏、对话中显示评分、提示词增强和分析模型。](assets/mode-zh.png)
-
-</div>
-
-- **及时纠偏** 在最新消息可能导致误操作时给出提示。点 **怎么补救** 看可发的澄清句，或选 **忽略这次**。适合等待时会告诉你什么时候再开口。提醒复用本次分析结果，可能晚于 AI 的操作。
-- **对话中显示评分** 在回答下方直接给出分数，点开可看依据。分析尚未完成、信息不足、超时、被截断或评分不完整时，会显示对应状态。缺失的分数不计为零。关闭显示后，**帮帮我** 和 **学习进步** 仍可看分。
-- **提示词增强** 在输入框的模型名称旁显示 **增强**。点一下，先读原稿短评，再决定是否替换。可编辑、复制或保留原稿，替换后仍由你发送。
-- **分析模型** 默认跟随会话，也可以另选一个模型做复盘。新模型用于之后的分析。需要接入其他服务时，先到 **DSH 设置 → 模型 → 添加模型提供商**，也可用自定义模型 API，再回来刷新列表并保存。
+菜单里打开 **回形针模式**。你看到的名称取决于当前模型，图里用「示例模型」演示。第一次开启后，**及时纠偏、对话中显示评分、提示词增强** 都已打开。关掉设置面板即可回到对话。
 
 <div align="center">
 
-![增强提示词时一次查看原稿评分、短评和可编辑的增强稿。](assets/enhance-zh.png)
+![先点输入框右下方的模型名称，再打开回形针模式开关。](assets/first-mode-zh.png)
 
 </div>
 
-**自己的进步，按自己的原话算。** 只看预览不会增加成长记录。若本对话下一条消息原样采用最新增强稿，发送后只存一次**原稿评分**，再次点 **帮帮我** 可直接看。若改过再发，则按最终文字分析。为避免重复消耗，未返回有效分数时不会静默重试。
+### 2　写下草稿，先别发送
 
+```text
+帮我写个读书会通知，
+周六下午三点，图书馆二楼，
+记得带书。
+```
+
+点模型名称旁的魔杖 **增强**。右边的箭头是发送键，等改好再点。
+
+<picture><source media="(max-width: 600px)" srcset="assets/first-composer-zh-small.png">![蓝框圈出增强按钮。窄屏时显示一根魔杖。](assets/first-composer-zh.png)</picture>
+
+### 3　看原稿评分，选「替换草稿」
+
+时间、地点都写清了，缺的是**发给谁、发在哪里**。「读书群里的一条短消息」和「张贴在图书馆的公告」，写法很不一样。
+
+<div align="center">
+
+![原稿评分为示例值。可以编辑增强预览，点保留原稿或替换草稿。](assets/first-enhance-zh.png)
+
+</div>
+
+**替换草稿只改输入框。** 看清楚时间、地点、带书这三件事都在，再点发送。想用自己的写法就选 **保留原稿**。
+
+### 4　看回答下方的「原稿评分」
+
+<picture><source media="(max-width: 600px)" srcset="assets/first-score-zh-small.png">![群通知下方显示原稿评分。点分数就能打开这轮的评分依据。](assets/first-score-zh.png)</picture>
+
+点分数看依据。这里的 **84.5** 评的是你最初写的那句话。只看预览不会增加记录。同一对话里，下一条消息原样采用最新增强稿，回形针就沿用这次分析，省下一次复盘请求。如果改过再发，就分析实际发出的文字。
+
+<a name="growth"></a>
+
+## 怎么看自己有没有进步？
+
+1. 左侧点 **插件 → 回形针**。在详情页的 **包含的组件** 里再点一次 **回形针**，选 **学习进步**。也可从 **设置 → 回形针** 进入。[看入口截图](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#growth)
+2. 点 **周**，将 **查看分数** 从「总分」切到 **表达**，尽量选同一个评分模型。
+3. 展开下面的 **评分明细**，挑一条记录点 **打开原对话**。找一个当时没说清的词，下次只练这一处。
+
+![48 条模拟记录中的表达分数，按最近 12 周显示趋势。](assets/progress-zh.png)
+
+刚开始只有一个点很正常。图中是 48 条演示记录。分数回落时，可以像查「日期」那样找一个具体例子。想知道改法有没有帮上忙，再看同类任务**一次做对了几次、还有几次得自己修**。[试试做法对比](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#compare)
+
+<a name="features"></a>
 <a name="coach"></a>
-
-### 反复卡住 · 试一种不同的做法
-
-同一工具连续失败、同类问题反复解释、交付后多次补改，或者同一项目在几个会话里反复出错，都可能触发本地提醒。它会建议你试一个具体动作，比如给出正反例、先做一个样例、用同一输入复测，或换个假设排查。
-
-<details>
-<summary>提醒怎样触发，怎样反馈和静音？</summary>
-
-同一轮同一工具出现 3 次未恢复的失败，或最近 24 小时最后 6 轮中出现 2 轮亲自补改、2 轮重复纠正、同一文件在两轮交付后又有变化，或 3 轮报错等情况，都可能触发提醒。项目提醒回看最近 7 天，至少涉及 2 个会话和 3 个不同轮次。取消、明确的审批拒绝和普通搜索无匹配不会当成工具失败。提醒有冷却间隔，可静音 24 小时。
-
-点 **复制试试** 后，如果你在 24 小时内继续同一会话，下一轮会询问一次效果。可查看上轮原句。**有用，存为经验** 会记下方法，**没用，换个思路** 会换建议，**没试** 会结束追问。点错可以在短暂显示的 **撤销** 中恢复。以后遇到类似问题，会优先考虑你确认有效的做法。
-
-</details>
-
 <a name="notes"></a>
-
-### 我的经验 · 把有用的说法留给下次
-
-**复盘 → 我的经验** 保存 AI 分析和手写笔记。也可以选 **自己写** 快记一句，在 **详细复盘** 里补充经过、做法和效果。标记 **待尝试、试过有效、需要调整**，以后从最新一轮的 **··· → 复用做法** 找回近期记录。
-
-- **写入记忆** 适合稳定偏好，比如「批量处理前让我确认一行」。
-- **做成 Skill** 适合反复用的流程，比如「核对列名 → 试做一行 → 验收日期 → 批量处理」。
-
-<details>
-<summary>编辑、删除、试用和导出的范围</summary>
-
-在 **全部复盘** 可修改记录和改判线索。新笔记可撤销，已有记录可删除。删除笔记后，原对话、已保存的试用指令副本和已导出的文件会保留。快捷复用列表取最近更新的 10 条可用做法，排除标成「需要调整」的记录。
-
-选择项目或全局范围，编辑内容，点 **预览文件** 核对路径和全文，再点 **确认写入**。预览有效 5 分钟。记忆追加到项目 `AGENTS.local.md` 或全局 `$DSH_HOME/AGENTS.md`，会检查重复。Skill 在项目 `.dsh/skills/<名称>/SKILL.md` 或全局 `$DSH_HOME/skills/<名称>/SKILL.md` 新建。同名 Skill 会提示换名。导出后可在新会话里检查效果。
-
-</details>
-
 <a name="compare"></a>
-
-### 做法对比 · 先看一行，到底能少改几次？
-
-选一条经验，点 **用这条做法试一次**。也能在最新一轮的 **··· → 试一种做法** 开始。完成后点 **记录结果**，或在 **做法对比** 补记已完成的任务。
-
-下面的模拟示例中，同一类报价表任务各验收了 5 次。平常做法一次通过 2 次、亲自补改 2 次。先看一行后，一次通过 4 次、亲自补改 0 次。
-
-<details>
-<summary>看对比截图和验收规则</summary>
-
-<div align="center">
-
-![演示数据，平常做法和先试一行分别有 2/5 和 4/5 一次通过。](assets/compare-zh.png)
-
-</div>
-
-任务类型、模型和任务标签相同的试用归为一组，不同指令版本分开统计。用人工检查、样例对照或运行测试验收，记录 **一次通过、补充后通过、亲自补改、未完成**。未验收的任务可稍后补填。复制、提交或计划本身都不算通过。
-
-标明模型且两种做法各有至少 3 次验收后，页面显示一次通过率和亲自补改率相差多少个百分点。混用验收标准时会提示。展开记录可核对困难、笔记和来源，也能修改、删除或再试一次。若问题集中在遗漏要求、步骤过多、随意猜测或缺少验证，页面会提示下一种可以试的做法。
-
-</details>
-
 <a name="history"></a>
 
-### 统计与审批 · 找出返工发生在哪里
+## 还可以怎样用？
 
-在 **更多** 查看 **近 30 天统计**、**变更线索** 和 **审批**。点数字能查到具体记录，回到原会话核实。
-
-<details>
-<summary>30 天对照、12 周趋势、线索确认和审批详情</summary>
-
-- **近 30 天统计** 对照前 30 天的亲自补改、重新说明、记下经验和标为有用。补改和重说按会话和轮次分别计数，同轮补改多个文件算一轮。一个月内同类判断多次出现时，页面还会建议下次可以试什么。
-- **变更线索** 展示近 12 周趋势、变化最多的文件和最近事件。插件把 AI 通过文件工具写入后的文件指纹与随后读到的内容对照，也会查找可能的重复解释。自动格式化也可能改变文件。回到 **复盘**，逐条确认是亲自补改、重新说明、正常迭代还是工具自动改动，也可以跳过或改判。
-- **审批** 可按工作区、用户环境、系统级筛选，查看本周批准、全局安装及拒绝情况。展开可核对申请理由、脱敏命令、当时策略、实际审批决定、工具结果与同期文件变化。批准与实际执行分别记录。回形针只观察，审批仍由 DSH 处理。
-
-</details>
+| 遇到这种情况 | 试试这个操作 |
+| --- | --- |
+| AI 还在按约定出样例，我该不该催？ | [看等待或叫停的时机](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#timing) |
+| 同一个地方改了好几次还不对 | [试试另一种检查结果的办法](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#coach) |
+| 一句话很好用，下次还想照着做 | [在「我的经验」里复用、写入记忆或做成 Skill](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#notes) |
+| 想知道自己有没有少返工 | [看近 30 天统计、变更线索和审批](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#history) |
+| 想换一个便宜些的模型来分析 | [选择分析模型，了解费用和隐私](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#data) |
 
 <a name="data"></a>
 
-### 模型与隐私
+## 遇到问题，先看这里
 
-新分析和主动补评会把截至目标消息或轮次的最近对话发给所选分析模型。回形针模式会分析新消息，原样采用增强稿时复用原稿分析。点增强只发送当前普通文字草稿，不附带对话历史和附件。增强本身与正常聊天仍可能收费。模型支持时，仅为回形针的请求关闭深度推理，不影响主对话。云端服务可能收费。仅需本地记录时，关闭回形针模式，用 **自己写** 保存。反复受阻的本地计数无需模型。
+- **找不到「帮帮我」**　等 AI 回答结束，把鼠标移到回答下方。仍没有就去插件列表确认已启用。升级后完整退出并重开 DSH。
+- **找不到「增强」**　打开模型菜单，确认「回形针模式」和「提示词增强」都开着。先输入一句普通文字，窄屏找魔杖图标。
+- **没有分数**　「协作评分中」表示还在等。寒暄或信息不足可能不评分。模型超时或输出被截断时，可以点「帮帮我」重试，可能消耗额度。
+- **想停止自动分析**　再次点模型名称，关掉「回形针模式」。关闭「对话中显示评分」只会隐藏分数。
 
-<details>
-<summary>发送范围、本地文件、命令和配置</summary>
+**隐私与费用**　新复盘会把相关对话发给所选模型，增强只提交草稿正文。云端模型可能收费。第一次练习请用虚构资料，别贴密码或客户隐私。[了解发送范围](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#data)
 
-最多取 8 条用户和助手正文。每条最多 1,000 个 UTF-16 代码单元，合计最多 5,000 个。发送前尽力脱敏，正文仍可能包含敏感信息。工具事件、推理、系统指令和附件块不纳入分析。手动分析、更换模型和导出需在运行 DSH 的本机操作。
+---
 
-| DSH 命令 | 用途 |
-| --- | --- |
-| `/backstitch` | 最近 30 天的线索、确认轮次和反馈摘要 |
-| `/backstitch consents` | 查看审批摘要 |
-| `/backstitch path` | 定位本机记录文件 |
-| `/backstitch help` | 查看命令帮助 |
+[v0.1.5 下载与更新](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [完整手册](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md) · [DSH 插件市场](https://awesome-dsh-plugin.com/zh/p/ye-zi-ming/dsh-backstitch/) · [反馈问题](https://github.com/ye-zi-ming/dsh-backstitch/issues)
 
-数据位于 `<profile>/backstitch/rework-ledger/`，按需创建。复盘与评分在 `reviews.json`，做法对比在 `trials.json`，模型与模式设置在 `review-model.json`，提醒在 `reminders.json`，原始线索在 `events.jsonl`，审批在 `consents.jsonl`。均为本地明文。卸载后记录仍在，审批默认保留 90 天，提醒使用最近 7 天的记录。文件损坏时先备份再修复。
-
-在现有插件条目上调整配置。下面的示例开启会话提醒，每月最多提示 3 类重复问题。
-
-```yaml
-- id: backstitch
-  name: dsh-backstitch
-  config:
-    enabled: true
-    reminders: true      # 会话提醒
-    monthlyCap: 3        # 每月页内建议类别上限，0 关闭
-    maxBytes: 5242880    # 参与文件指纹核对的大小上限
-    retentionDays: 90    # 审批记录保留天数
-    ignore:
-      - '**/*.snap'
-      - 'tmp/**'
-```
-
-</details>
-
-## 使用许可
-
-© 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming)。允许个人使用、单位内部统一部署和收费客户项目成果交付。禁止对外分发、转售或集成插件。[专有软件许可协议](LICENSE) · [反馈问题](https://github.com/ye-zi-ming/dsh-backstitch/issues)
+© 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming) · [专有许可](LICENSE)。个人、单位内部和收费客户项目可用。禁止对外分发、转售或集成插件。

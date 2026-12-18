@@ -1,308 +1,195 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/cover-en-small.png">![dsh-backstitch · 回形针 — AI keeps evolving. Keep it up!](assets/cover-en.png)</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/cover-en-small.png">![dsh-backstitch · AI keeps evolving. Keep it up!](assets/cover-en.png)</picture>
+
+[Install](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#install) · [Try it](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help) · [Progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) · [Guide](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md) · [中文](README.md)
 
 </div>
 
-<div align="center">
+## AI misunderstood you. What should you say next?
 
-[v0.1.5](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [Install](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#install) · [Progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) · [All features](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#features) · [简体中文](README.md)
+You wanted to know **when the order ships**. You asked for a column called “Date”. The table looks great, but every entry is a **quote date**.
 
-</div>
+**Paperclip** (`dsh-backstitch`) is a coaching plugin for DeepSeek Harness (DSH). It shows you where AI might have gone off track, suggests a follow-up you can send, and gives you something concrete to check. Over time you can see which habits help you get better results.
 
-**Last month it took three tries to explain a task. Can you get it across in one today?**
-
-dsh-backstitch is an AI collaboration coach for DeepSeek Harness (DSH). It shows how AI may interpret your words and gives you a clearer version to try. Over time, your scores and checked results help you see which changes to your requests, planning and feedback save you work.
+| What are you trying to do? | Start here |
+| --- | --- |
+| Figure out why an answer looks wrong | Click [Help](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help) under that reply to review just one turn |
+| Make a request clearer before sending | Turn on [Paperclip mode](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode) and click **Enhance** |
+| See which habits are changing | Open [Learning progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) to revisit scores and conversations |
 
 <a name="install"></a>
 
-**New in v0.1.5**　Click **Enhance** before sending to get a score for your original words and a suggested rewrite in one request. Send it unchanged to save a second review call. [See how it works](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode)
+## Install in DSH
 
-## Install online
+**New to DSH?** [Get DeepSeek Harness for Windows or macOS](https://www.deepseek.com/en/download/). Open the desktop app and check that you can send a message and receive a reply. If Paperclip is already installed, [skip to the first exercise](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help).
 
-**macOS and Windows use the same link.** In the DSH desktop app, open **Plugins → Add plugin**. Copy the entire line below into **Package name or address**. Choose **Install → Enable now**.
+1. In the DSH desktop app, click **Plugins** on the left, then **Add plugin** at the top right.
+2. Copy the entire line below into **Package name or address**. The same link works on Windows and Mac. You can also right-click or press and hold the [install link](https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz) and choose Copy link.
 
 ```text
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-For your first review, click **Help** next to the copy and rating buttons on any completed reply. You can also search for `dsh-backstitch` in the [DSH plugin market](https://awesome-dsh-plugin.com/p/ye-zi-ming/dsh-backstitch/). The link above installs the latest GitHub release while the catalog syncs.
+3. Check the source, then choose **Install → Enable now**. Find **dsh-backstitch** in the plugin list and check that its switch is on.
 
-<details>
-<summary><strong>Install online for DSH Web</strong> · Windows PowerShell, macOS and Linux</summary>
+<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-en-small.png">![The dsh-backstitch entry in the plugin list. The switch on the right enables the plugin.](assets/first-enabled-en.png)</picture>
 
-For **DSH Web**, run one command on the computer hosting the service.
+**Help is ready.** Paperclip mode is a separate switch for automatic reviews. Leave it off for your first exercise.
 
-**Windows PowerShell**
-
-```powershell
-dsh.cmd plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
-```
-
-**macOS / Linux**
-
-```sh
-dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
-```
-
-Restart the service with the `web` profile and refresh the page. Desktop and Web use separate installations and records. Desktop includes its runtime. The plugin targets DSH `^0.3.0-rc.2` and Node.js `^22.19.0 || >=24.0.0`.
-
-</details>
-
-**Need an offline copy?** Download v0.1.5 for your system.
-
-<div align="center">
-
-[![Download for macOS (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) [![Download for Windows (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip)
-
-</div>
-
-<details>
-<summary>Offline installation, upgrades and checksums</summary>
-
-| Platform | After downloading |
-| --- | --- |
-| [macOS · Plugin package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) | Keep the `.tgz` intact. Select it in Finder and press `⌥⌘C` to copy its full path. |
-| [Windows · Offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) | Right-click the ZIP, select **Extract All**, open `START.html` and choose **Copy address**. Keep the `.tgz` inside. |
-
-Paste the path into **Plugins → Add plugin → Package name or address**. Select **Install → Enable now**. Remove surrounding quotation marks if you copy a Windows path manually. If your Mac browser expands the archive, use the online link above.
-
-For DSH Web, open a terminal in the folder containing the `.tgz` and run the command for your system.
-
-```powershell
-dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.5.tgz" -ErrorAction Stop).Path.Replace('\','/'))
-```
-
-```sh
-dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
-```
-
-Finish running tasks before upgrading. Use **Update** when the market offers it. If DSH asks you to remove a previous URL or file installation, uninstall the earlier plugin before adding the new one. Your local records are stored separately. Quit and reopen DSH after upgrading. Use `⌘Q` on macOS or exit from the system tray on Windows.
-
-[SHA-256 checksums](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/SHA256SUMS) · [All release files](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5)
-
-</details>
-
-<a name="growth"></a>
-
-## See how your skills change over time
-
-Open **Settings → dsh-backstitch → Learning progress**. To see whether your requests are getting more precise, choose **Wording**, keep the review model fixed and switch between **Week**, **Month** and **Year**. You can also view your total or any of the other seven skills.
-
-<div align="center">
-
-![Illustrative wording trend over 12 weeks. The 48 sample scores average 71.2 out of 100.](assets/progress-en.png)
-
-</div>
-
-*This example uses 48 simulated records, four per week. The other screenshots also use sample data.*
-
-In the example, Wording fell from 81 in week eight to 72 in week nine. Open **Averages and sample counts by period**, then use **Score details** to revisit the original chats. Suppose several low scores came from saying “change that one” after discussing two files. Try one small habit next week. **Name the file and column you want changed.**
-
-<details>
-<summary><strong>Eight skills</strong> · How scores, trends and earlier reviews work</summary>
-
-| Skill | Weight | Ask yourself |
-| --- | ---: | --- |
-| Intent | 20% | What result do I want AI to deliver? |
-| Information | 15% | Given the conversation so far, what input is missing? |
-| Logic | 15% | If requirements conflict, which takes priority? |
-| Wording | 15% | Does “that one” identify exactly one thing? |
-| Planning | 10% | Where would a small sample help? |
-| Timing | 10% | Would another message change the next step? When should I speak up? |
-| Feedback | 10% | How does the actual result differ from what I expected? |
-| AI awareness | 5% | What can AI access, and what should I verify? |
-
-Each applicable skill gets a whole-number score out of 100. The weighted average is rounded to one decimal place. If only Intent and Information apply and score 91 and 73, the total is `(91 × 20 + 73 × 15) ÷ 35 ≈ 83.3`. Skills you had no chance to use are skipped. A greeting can have a rewrite without a score.
-
-The chart covers the last 12 weeks, 12 months or up to six years on your local calendar. Weeks begin on Monday. Each point averages only records scored on the selected skill. Empty periods leave gaps. Filter by review model and open a record for evidence, time, model and a link to the original chat when available.
-
-Earlier five-part prompt scores and six-part collaboration scores have their own history. Choose **Reassess with new criteria** on an older turn. You can also retry a missing score, add an **AI rewrite** or choose **Estimate success**. Each requested addition makes one more call to the review model and stays with the original record.
-
-</details>
-
-<a name="features"></a>
-
-## All features
-
-| What would you like to do? | Where to go |
-| --- | --- |
-| [Spot a misunderstanding and rewrite a prompt](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help) | Completed reply → Help |
-| [Enhance drafts, see scores and alerts, or choose a review model](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode) | Model name → Paperclip mode |
-| [Track weekly, monthly and yearly progress](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#growth) | Settings → dsh-backstitch → Learning progress |
-| [Try a different approach after repeated setbacks](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#coach) | Reminder under the latest reply |
-| [Reuse a practice or turn it into memory or a skill](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#notes) | Review → My practices |
-| [Check which approach saves work](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#compare) | Compare |
-| [Review 30-day totals, file changes, clarifications and approvals](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#history) | More |
-| [Manage local records, model access and reminders](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#data) | Privacy, commands and configuration |
+[Illustrated installation](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#install) · [Windows offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) · [macOS package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) · [DSH Web and upgrades](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#other-install)
 
 <a name="help"></a>
 
-### Help · Review any turn
+## First exercise · Get the right dates in a table
 
-You said “Go ahead.” AI might change the whole spreadsheet when you meant to approve one sample row. Click **Help** to see what the model could infer, where the instructions could go wrong and what to say next time.
+Practice one small change. **Give an ambiguous column a precise name.** Everything you need is below. The screenshots use fictional data and highlight the controls in blue. AI reviews may use credits. Answers and scores vary by model.
 
-<div align="center">
+### 1　Copy this into a new chat
 
-<picture><source media="(max-width: 600px)" srcset="assets/repair-en-small.png">![An ambiguous go-ahead could apply to the whole sheet. The suggested follow-up limits the change to one row.](assets/repair-en.png)</picture>
+You're ordering mugs for an event. You care about when the mugs ship. Start a **New session** in DSH, paste the request and send it.
 
-</div>
+```text
+Make a table with the shop,
+unit price and date.
+Fern sells mugs at $18 each.
+Quoted March 2, ships March 7.
+Sail sells mugs at $16 each.
+Quoted March 3,
+no shipping date given.
+```
 
-Hover over an earlier reply or focus it with the keyboard. A review uses the conversation through the selected turn and saves automatically. Opening a saved review reuses it. **Help** in **Settings → dsh-backstitch → Review** targets the latest completed turn in your main chat.
+### 2　Click Help under the finished reply
 
-- **AI rewrite** gives you a clearer way to express your intent. Use **Edit → Save** to revise it. **Copy** takes the text. **Copy and send** also sends it as a new message to the current conversation. Drafts, references and attachments stay in the composer.
-- **When to speak** depends on what happens next. Add a missing fact, clarify an ambiguity, stop a risky action, wait for the agreed sample or verify a result. When waiting makes sense, the rewrite is labeled **For next time**.
-- **Chance of success** appears under **See reasons for these scores**. The model estimates a high, medium or low chance of getting the original task right on the first attempt, with a reason. A clear request can still have a low chance of success when the model cannot access a required file.
+Move your pointer below the answer. Look for the **two sparkles** next to the copy and feedback buttons. In narrow windows only the icon appears. You can also do this on an older reply.
 
-<div align="center">
+<picture><source media="(max-width: 600px)" srcset="assets/first-help-en-small.png">![The table uses March 2 and March 3. The blue outline highlights Help just below the answer.](assets/first-help-en.png)</picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/review-en-small.png">![A review recommends waiting for the sample and shows a rewrite, eight collaboration scores and a task success estimate.](assets/review-en.png)</picture>
+In this example, March 2 and March 3 are the **quote dates**. If your model already showed the ship dates correctly, [skip to the check](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#check). If it asks which date to use, tell it “Ship date. Write ‘To confirm’ when it's missing.”
 
-</div>
+### 3　Read the feedback and choose a follow-up
 
-<details>
-<summary>Editing, sending and retrying a review</summary>
+Look at **How AI may read this** and **AI rewrite**. Two details matter here. Name the date you want and explain how to handle a missing value.
 
-Close the card or press `Esc` inside it to keep the saved note. Before sending, the plugin checks the saved text, active conversation and permissions. If you switch chats, open a read-only chat or edit a record elsewhere, check the latest version first. If delivery is uncertain, look at the last message before retrying.
+<picture><source media="(max-width: 600px)" srcset="assets/first-review-en-small.png">![The review explains the ambiguity. Copy and send posts the suggested correction immediately.](assets/first-review-en.png)</picture>
 
-If a response is truncated or cannot be parsed, **Edit local draft** gives you a local example to adapt and save. You can use a complete suggestion even if the model left the scoring incomplete.
+- Want to change the wording? Click **Copy**, paste it into the chat, edit it and send it yourself.
+- Happy with the suggestion? **Copy and send** posts it to the current chat **immediately**. No second click is needed.
+- Just looking? Click **Close**. Your review is saved. You can leave **Save as memory** and **Create skill** alone.
 
-</details>
+If the suggestion doesn’t fit and you haven’t sent a correction yet, send this in the same chat.
+
+```text
+Change “Date” to “Ship date”.
+Use only the details
+I gave you.
+Write “To confirm” if the
+ship date is missing.
+Never substitute
+the quote date.
+```
+
+<a name="check"></a>
+
+### 4　Check two cells
+
+| Shop | Unit price | Ship date |
+| --- | --- | --- |
+| Fern | $18 | **March 7** |
+| Sail | $16 | **To confirm** |
+
+Did Fern keep its actual ship date? Did Sail's missing date stay unknown? If so, you're done. Next time, start with “Show shop, unit price and ship date. Write ‘To confirm’ for missing dates.”
+
+> **Try it elsewhere.** Ask for “amount paid” on an expense report or “meeting start time” on a calendar. Then tell AI what to do if that detail is missing.
 
 <a name="mode"></a>
 
-### Paperclip mode · Get help while you work
+## Before you send · Write a book club reminder
 
-Click the **model name → Paperclip mode** in the composer. The mode starts off. A single click turns it on. All three options start enabled and remember your choices. Turning it off cancels queued analyses. **Help** remains available for a single turn. The same switch is in **Settings → dsh-backstitch → More**.
+**Turn on Paperclip mode when you want feedback as you work.** It reviews new messages automatically and can use model credits. For occasional reviews you can keep using **Help**.
 
-<div align="center">
+### 1　Click the model name at the bottom right of the message box
 
-![Paperclip mode settings for timely alerts, scores in chat, prompt enhancement and the analysis model.](assets/mode-en.png)
-
-</div>
-
-- **Timely alerts** flag a specific risk in your latest message. Choose **How to fix it** for a clarification you can send, or **Dismiss**. If another message would interrupt the task, the alert tells you when to speak up. An alert uses the same review request and may arrive after AI has begun the action.
-- **Show scores in chat** puts a score below each completed reply. Click to see the evidence. You can also see when scoring is pending, lacks evidence, times out, or ends with an incomplete response. Missing scores never count as zero. **Help** and **Learning progress** still work with inline scores off.
-- **Prompt enhancement** adds **Enhance** beside the model selector. Check the feedback on your initial wording. Edit, copy or apply the suggestion, or keep your original. You choose when to send.
-- **Analysis model** follows the current chat by default. Select another model to review future messages. To connect a new service, add a provider or custom model API in DSH model settings, then refresh the list and save your choice.
+Turn on **Paperclip mode**. You'll see your own model name where the screenshot says “Demo model”. **Timely alerts**, **Show scores in chat** and **Prompt enhancement** start on. Close the settings panel to return to the chat.
 
 <div align="center">
 
-![Review the original score, read the feedback and edit the enhanced draft in a single preview.](assets/enhance-en.png)
+![Click the model name, then switch on Paperclip mode.](assets/first-mode-en.png)
 
 </div>
 
-**Track your own progress.** Previews stay out of the chart. When the next message in this chat matches the latest suggestion, Paperclip records the **Original draft** score once and **Help** opens that same review. If you edit before sending, your final wording is assessed instead. Missing scores never trigger automatic retries.
+### 2　Type a draft and pause before sending
 
+```text
+Write a book club reminder.
+Saturday at 3 pm,
+second floor of the library.
+Bring a book.
+```
+
+Click **Enhance**, the wand next to the model name. Save the send arrow for later.
+
+<picture><source media="(max-width: 600px)" srcset="assets/first-composer-en-small.png">![The wand beside the model selector opens Enhance. Narrow layouts show only the icon.](assets/first-composer-en.png)</picture>
+
+### 3　Review the original score and choose Replace draft
+
+The time and place are clear. What's missing is **who will read it and where**. A message for a group chat sounds different from a notice on the library wall.
+
+<div align="center">
+
+![Check the score for your own wording, edit the preview, then choose Keep original or Replace draft.](assets/first-enhance-en.png)
+
+</div>
+
+**Replace draft only changes the text in the message box.** Check that the time, location and reminder to bring a book are still there. Then click Send. Prefer your wording? Choose **Keep original**.
+
+### 4　Find Original draft under the reply
+
+<picture><source media="(max-width: 600px)" srcset="assets/first-score-en-small.png">![The Original draft score appears under the book club message. Click it to open the evidence.](assets/first-score-en.png)</picture>
+
+Click the score to see the reasons. **84.5** here is the score for your original wording. A preview alone adds nothing to the chart. Send the latest suggestion unchanged as the next message in the same chat to reuse that review and save a model call. If you edit it, Paperclip reviews the text you actually send.
+
+<a name="growth"></a>
+
+## How can I tell if I'm improving?
+
+1. Open **Plugins → dsh-backstitch**. Under **Components**, click **dsh-backstitch** again, then **Learning progress**. You can also open **Settings → dsh-backstitch**. [See the buttons](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#growth)
+2. Select **Week**, switch **Score** from “Total” to **Wording** and keep the same review model when comparing scores.
+3. In **Score details**, pick a review and click **Open original chat**. Find one word you could have made more specific and practice that change next time.
+
+![A 12-week trend for Wording with 48 fictional reviews.](assets/progress-en.png)
+
+One point is normal when you're starting out. This example uses 48 simulated reviews. If a score dips, look for an example like “Date”. To see whether the change helped, compare **how often you got it right on the first try** and **how often you had to fix it yourself**. [Compare approaches](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#compare)
+
+<a name="features"></a>
 <a name="coach"></a>
-
-### When work stalls · Try a different approach
-
-Repeated tool failures, another round of corrections or the same snag across chats in a project can trigger a local reminder. It might suggest showing a good example and a counterexample, trying one sample, retesting the same input or checking a different assumption.
-
-<details>
-<summary>When reminders appear, how to rate them and how to mute them</summary>
-
-Possible triggers include three unresolved failures of the same tool in one turn, fixes or clarifications across two turns, changes to the same file after two deliveries, or errors in three turns. The chat window covers the last six turns within 24 hours. Project reminders look back seven days across at least two chats and three distinct turns. Cancellations, explicit approval denials and ordinary empty searches are excluded. Reminders have a cooldown and can be muted for 24 hours.
-
-Choose **Copy to try**. If you continue the chat within 24 hours, the next turn asks once how it went. Check the original suggestion, choose **Helped · save practice**, **Try another way** or **Did not try**. A short-lived **Undo** lets you reverse feedback or a mute. Helpful practices may be suggested again in similar situations.
-
-</details>
-
 <a name="notes"></a>
-
-### My practices · Keep the wording that worked
-
-**Review → My practices** holds AI reviews and handwritten notes. Use **Write it myself** for a quick sentence or **Full review** for context, category and outcome. Mark a practice **To try**, **Helped** or **Needs work**. Find recent ones through **··· → Reuse practice** beside the latest reply.
-
-- **Save as memory** for a recurring preference such as “Show me a sample before a batch update.”
-- **Create skill** for a repeatable workflow such as checking headers, testing a row, validating dates and then processing the batch.
-
-<details>
-<summary>Editing, deleting and exporting practices</summary>
-
-Use **All reviews** to edit notes and change decisions. You can undo a new note or delete an existing one. The original chat, saved trial instructions and exported files remain available. Quick reuse offers up to ten recently updated practices, excluding those marked **Needs work**.
-
-Choose a project or global scope and edit the text. Use **Preview file** to check the path and contents before **Confirm write**. Previews expire after five minutes. Memory appends a rule to the project's `AGENTS.local.md` or global `$DSH_HOME/AGENTS.md` with duplicate checks. Skills are created under `.dsh/skills/<name>/SKILL.md` in a project or `$DSH_HOME/skills/<name>/SKILL.md` globally. Choose a new name if one already exists. Check the result in a new chat.
-
-</details>
-
 <a name="compare"></a>
-
-### Compare · Did asking for one row actually help?
-
-Open a saved practice and choose **Try this practice**, or start from **··· → Try a practice** on the latest turn. Choose **Record outcome** after checking the work. **Compare** also lets you log a completed task.
-
-In this simulation, five comparable spreadsheets were checked for each approach. The usual approach passed twice on the first try and needed two manual fixes. Asking for a sample first produced four first passes and zero manual fixes.
-
-<details>
-<summary>See the comparison and how outcomes are counted</summary>
-
-<div align="center">
-
-![Simulated results for two approaches, with 2 of 5 and 4 of 5 first passes.](assets/compare-en.png)
-
-</div>
-
-Trials are grouped by task type, model and task label. Different versions of an instruction are counted separately. Check by inspection, sample comparison or tests. Record a first pass, a pass after guidance, a manual fix or unfinished work. You can complete an unchecked entry later. A plan, copy or send action alone does not count as a pass.
-
-With a model label and at least three checked tasks per approach, the plugin shows percentage-point differences in first-pass and manual-fix rates. It flags mixed checks. Open the entries to review obstacles, notes and sources, edit or delete a trial, or try an approach again. Repeated obstacles such as missed requirements, guesses or missing verification can prompt a suggestion for your next trial.
-
-</details>
-
 <a name="history"></a>
 
-### Statistics and approvals · Find recurring rework
+## What else can I do?
 
-**More** contains **30-day summary**, **Signals** and **Approvals**. Click a count to inspect the records and return to the original chat.
-
-<details>
-<summary>30-day comparisons, 12-week trends, confirmations and approval details</summary>
-
-- **30-day summary** compares your fixes, clarifications, notes and helpful practices with the prior 30 days. Fixes and clarifications count distinct turns in each chat. Multiple files fixed in one turn count as one fix. Repeated decisions within a month can prompt a suggestion.
-- **Signals** shows a 12-week trend, frequently changed files and recent events. The plugin compares fingerprints of files AI wrote with later file contents and looks for repeated explanations. Automatic formatting can also change a file. In **Review**, confirm whether a change was a manual fix, clarification, normal iteration or automated edit. You can skip or change a decision.
-- **Approvals** can be filtered by workspace, user environment or system scope. Review weekly approvals, global installs and denials. Inspect the request, redacted command, policy, decision, tool result and related file changes. The plugin records approval and execution separately. DSH handles approval decisions.
-
-</details>
+| Situation | Try this |
+| --- | --- |
+| AI is preparing the sample I asked for. Should I interrupt? | [Decide when to wait and when to stop](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#timing) |
+| The same mistake keeps coming back | [Try another way to check the result](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#coach) |
+| A particular instruction worked well | [Reuse it, save a preference or create a skill](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#notes) |
+| I want to see whether I do less rework | [Review 30-day totals, changes and approvals](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#history) |
+| I want a different model for reviews | [Choose a model and check costs and privacy](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#data) |
 
 <a name="data"></a>
 
-### Models and privacy
+## If you get stuck
 
-New analyses and requested reassessments send recent conversation text through the chosen message or turn to the selected analysis model. Paperclip mode reviews new text messages, reusing the original assessment when you send the suggestion unchanged. Enhance sends only the current plain-text draft, without attachments or chat history. Enhancement and regular chat may still use credits. Where supported, Paperclip turns off extended reasoning only for its own calls. Cloud charges may apply. For local notes, turn off Paperclip mode and choose **Write it myself**. Local counts of repeated setbacks require no model call.
+- **Can't find Help?** Wait for a complete answer and hover below it. Check the plugin is enabled. After updating, quit DSH completely and reopen it.
+- **Can't find Enhance?** Turn on **Paperclip mode** and **Prompt enhancement**. Type a plain-text request. Look for the wand in a narrow window.
+- **No score?** “Scoring…” means the review is still running. Greetings or insufficient evidence can leave a turn unscored. If it times out or the response was cut short, **Help** can retry using model credits.
+- **Want to stop automatic reviews?** Click the model name and switch off **Paperclip mode**. Switching off **Show scores in chat** only hides the inline scores.
 
-<details>
-<summary>What gets sent, storage, commands and configuration</summary>
+**Privacy and cost**　New reviews send relevant conversation text to the selected model. Enhance sends only the draft text. Cloud providers may charge for these requests. Use the fictional examples for practice and leave out passwords and private client data. [What gets sent](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#data)
 
-Up to eight user and assistant messages are included, limited to 1,000 UTF-16 code units each and 5,000 in total. Redaction is best effort. Sensitive details can remain in the text. Tool events, reasoning, system instructions and attachment blocks are excluded. Use the DSH host machine for manual AI analysis, model changes and exports.
+---
 
-| DSH command | Purpose |
-| --- | --- |
-| `/backstitch` | Summarize signals, reviewed turns and feedback over 30 days |
-| `/backstitch consents` | See the approval summary |
-| `/backstitch path` | Locate your local records |
-| `/backstitch help` | List commands |
+[Download v0.1.5](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [Full guide](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md) · [DSH marketplace](https://awesome-dsh-plugin.com/p/ye-zi-ming/dsh-backstitch/) · [Report a problem](https://github.com/ye-zi-ming/dsh-backstitch/issues)
 
-Files are created under `<profile>/backstitch/rework-ledger/`. Reviews and scores live in `reviews.json`, trials in `trials.json`, model and mode preferences in `review-model.json`, reminders in `reminders.json`, signals in `events.jsonl` and approvals in `consents.jsonl`. These local files are plain text and remain after uninstall. Approval records are retained for 90 days by default. Reminders use the past seven days. Back up damaged files before attempting recovery.
-
-Configure the existing plugin entry. For example, the following settings keep chat reminders on.
-
-```yaml
-- id: backstitch
-  name: dsh-backstitch
-  config:
-    enabled: true
-    reminders: true      # chat reminders
-    monthlyCap: 3        # monthly suggestion categories, 0 disables
-    maxBytes: 5242880    # maximum file size for fingerprinting
-    retentionDays: 90    # approval retention only
-    ignore:
-      - '**/*.snap'
-      - 'tmp/**'
-```
-
-</details>
-
-## License
-
-© 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming). Personal use, internal deployment and paid client work are permitted. External distribution, resale and integration of the plugin are prohibited. [Proprietary license](LICENSE) · [Report an issue](https://github.com/ye-zi-ming/dsh-backstitch/issues)
+© 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming) · [Proprietary license](LICENSE). Personal use, internal deployment and paid client work are permitted. External distribution, resale and product integration are prohibited.
