@@ -22,22 +22,24 @@ You wanted to know **when the order ships**. You asked for a column called “Da
 
 ## Install in DSH
 
+**Missing Help after a DSH 0.4 upgrade?** Update to **v0.1.6**. This release restores coaching reminders above the message box and keeps DSH 0.3 support. If the market still shows an older version, use the address below. Finish any active tasks before fully quitting and reopening DSH.
+
 **New to DSH?** [Get DeepSeek Harness for Windows or macOS](https://www.deepseek.com/en/download/). Open the desktop app and check that you can send a message and receive a reply. If Paperclip is already installed, [skip to the first exercise](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help).
 
 1. In the DSH desktop app, click **Plugins** on the left, then **Add plugin** at the top right.
-2. Copy the entire line below into **Package name or address**. The same link works on Windows and Mac. You can also right-click or press and hold the [install link](https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz) and choose Copy link.
+2. Copy the entire line below into the field at the top of the dialog. The same link works on Windows and Mac. You can also right-click or press and hold the [install link](https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz) and choose Copy link.
 
 ```text
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-3. Check the source, then choose **Install → Enable now**. Find **dsh-backstitch** in the plugin list and check that its switch is on.
+3. Check the source, then choose **Install → Enable now**. Select **dsh-backstitch** in the plugin list. In DSH 0.4, seeing **Disable** means the plugin is already enabled. In the earlier layout, check that the switch is on.
 
-<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-en-small.png">![The dsh-backstitch entry in the plugin list. The switch on the right enables the plugin.](assets/first-enabled-en.png)</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-en-small.png">![dsh-backstitch v0.1.6 is active. Its button reads Disable.](assets/first-enabled-en.png)</picture>
 
 **Help is ready.** Paperclip mode is a separate switch for automatic reviews. Leave it off for your first exercise.
 
-[Illustrated installation](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#install) · [Windows offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) · [macOS package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) · [DSH Web and upgrades](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#other-install)
+[Illustrated installation](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#install) · [Windows offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6-Windows.zip) · [macOS package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6.tgz) · [DSH Web and upgrades](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md#other-install)
 
 <a name="help"></a>
 
@@ -190,6 +192,6 @@ One point is normal when you're starting out. This example uses 48 simulated rev
 
 ---
 
-[Download v0.1.5](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [Full guide](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md) · [DSH marketplace](https://awesome-dsh-plugin.com/p/ye-zi-ming/dsh-backstitch/) · [Report a problem](https://github.com/ye-zi-ming/dsh-backstitch/issues)
+[Download v0.1.6](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.6) · [Full guide](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.en.md) · [DSH marketplace](https://awesome-dsh-plugin.com/p/ye-zi-ming/dsh-backstitch/) · [Report a problem](https://github.com/ye-zi-ming/dsh-backstitch/issues)
 
 © 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming) · [Proprietary license](LICENSE). Personal use, internal deployment and paid client work are permitted. External distribution, resale and product integration are prohibited.

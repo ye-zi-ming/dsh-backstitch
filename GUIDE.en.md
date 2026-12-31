@@ -2,7 +2,7 @@
 
 [Try your first review](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help) · [Enhance a draft](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#mode) · [简体中文](GUIDE.zh.md)
 
-**The switch in Plugins** enables dsh-backstitch. **Paperclip mode in the message box** turns on automatic analysis of new messages. For occasional reviews, enable the plugin and leave the mode off.
+Enable **dsh-backstitch** in **Plugins** to use it. **Paperclip mode in the message box** turns on automatic analysis of new messages. For occasional reviews, enable the plugin and leave the mode off.
 
 [Install](#install) · [Feature index](#features) · [Find your scores](#growth) · [When to speak](#timing) · [Compare](#compare) · [Cost and privacy](#data)
 
@@ -12,7 +12,7 @@
 
 1. Open [DeepSeek Harness for desktop](https://www.deepseek.com/en/download/) and check that AI can reply to a message.
 2. Click **Plugins** on the left and **Add plugin** at the top right. Use the main button. The small arrow shows other installation options.
-3. Copy the entire line below into **Package name or address**, the long field at the top of the dialog.
+3. Copy the entire line below into the field at the top of the dialog. Earlier versions may label it **Package name or address**.
 
 ```text
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
@@ -21,15 +21,17 @@ https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backst
 ![Paste the link into the outlined field and select Install at the bottom.](assets/first-install-en.png)
 
 4. The field may show only part of the address. Check that the full link ends in `dsh-backstitch.tgz`, then click **Install**. When prompted, choose **Enable now**.
-5. Find **dsh-backstitch** in the plugin list. Once its switch is on, return to your chat and [try Help](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help).
+5. Select **dsh-backstitch** in the plugin list. If DSH 0.4 shows **Disable**, the plugin is enabled. In the earlier layout, look for a switch that is on. Return to your chat and [try Help](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/README.en.md#help).
 
-<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-en-small.png">![The switch on the right enables dsh-backstitch. Click its name on the left to open the details.](assets/first-enabled-en.png)</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-en-small.png">![dsh-backstitch v0.1.6 is enabled. Its button reads Disable.](assets/first-enabled-en.png)</picture>
 
 You can also search for `dsh-backstitch` in the [DSH plugin market](https://awesome-dsh-plugin.com/p/ye-zi-ming/dsh-backstitch/). While the catalog shows an older release, the link above installs the latest one. If you're upgrading, see the steps below.
 
 <a name="other-install"></a>
 
 ## DSH Web, offline installation and upgrades
+
+**Missing Help after a DSH 0.4 upgrade?** Update to **v0.1.6**. This release restores coaching reminders above the message box and keeps DSH 0.3 support. If the market still shows an older version, use the address below. Finish any active tasks before fully quitting and reopening DSH.
 
 If you use the DSH desktop app, the steps above are all you need. If you start a DSH server and connect through a browser, expand the Web instructions.
 
@@ -50,15 +52,15 @@ dsh.cmd plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/re
 dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-Restart the service with the `web` profile and refresh the page. Desktop and Web use separate installations and records. Desktop includes its runtime. The plugin targets DSH `^0.3.0-rc.2` and Node.js `^22.19.0 || >=24.0.0`.
+Restart the service with the `web` profile and refresh the page. Desktop and Web use separate installations and records. Desktop includes its runtime. The plugin targets DSH `^0.3.0-rc.2 || ^0.4.0-rc.1` and Node.js `^22.19.0 || >=24.0.0`.
 
 </details>
 
-**Need an offline copy?** Download v0.1.5 for your system.
+**Need an offline copy?** Download v0.1.6 for your system.
 
 <div align="center">
 
-[![Download for macOS (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) [![Download for Windows (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip)
+[![Download for macOS (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6.tgz) [![Download for Windows (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6-Windows.zip)
 
 </div>
 
@@ -67,24 +69,24 @@ Restart the service with the `web` profile and refresh the page. Desktop and Web
 
 | Platform | After downloading |
 | --- | --- |
-| [macOS · Plugin package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) | Keep the `.tgz` intact. Select it in Finder and press `⌥⌘C` to copy its full path. |
-| [Windows · Offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) | Right-click the ZIP, select **Extract All**, open `START.html` and choose **Copy address**. Keep the `.tgz` inside. |
+| [macOS · Plugin package](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6.tgz) | Keep the `.tgz` intact. Select it in Finder and press `⌥⌘C` to copy its full path. |
+| [Windows · Offline kit](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6-Windows.zip) | Right-click the ZIP, select **Extract All**, open `START.html` and choose **Copy address**. Keep the `.tgz` inside. |
 
-Paste the path into **Plugins → Add plugin → Package name or address**. Select **Install → Enable now**. Remove surrounding quotation marks if you copy a Windows path manually. If your Mac browser expands the archive, use the online link above.
+Open **Plugins → Add plugin** and paste the path into the top field. Select **Install → Enable now**. Remove surrounding quotation marks if you copy a Windows path manually. If your Mac browser expands the archive, use the online link above.
 
 For DSH Web, open a terminal in the folder containing the `.tgz` and run the command for your system.
 
 ```powershell
-dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.5.tgz" -ErrorAction Stop).Path.Replace('\','/'))
+dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.6.tgz" -ErrorAction Stop).Path.Replace('\','/'))
 ```
 
 ```sh
-dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
+dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.6.tgz"
 ```
 
 Finish running tasks before upgrading. Use **Update** when the market offers it. If DSH asks you to remove a previous URL or file installation, uninstall the earlier plugin before adding the new one. Your local records are stored separately. Quit and reopen DSH after upgrading. Use `⌘Q` on macOS or exit from the system tray on Windows.
 
-[SHA-256 checksums](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/SHA256SUMS) · [All release files](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5)
+[SHA-256 checksums](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/SHA256SUMS) · [All release files](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.6)
 
 </details>
 
@@ -211,7 +213,7 @@ For a weekly update, try “Turn my meeting notes into three progress updates fo
 
 ## See how your skills change over time
 
-1. Open **Plugins** on the left. Click the **dsh-backstitch** name. The switch on the right would disable the plugin.
+1. Open **Plugins** on the left. Select **dsh-backstitch** and open **Settings**.
 2. Under **Components**, click **dsh-backstitch ›**, outlined in blue.
 
 <picture><source media="(max-width: 600px)" srcset="assets/first-config-en-small.png">![The plugin component in the details page, with its Running status on the right.](assets/first-config-en.png)</picture>

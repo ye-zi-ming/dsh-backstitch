@@ -22,22 +22,24 @@
 
 ## 安装到 DSH
 
+**升级到 DSH 0.4 后看不到「帮帮我」？** 请更新到回形针 **v0.1.6**。此版恢复输入框上方的纠偏提醒，也支持原有的 DSH 0.3 系列。若市场仍显示旧版，可直接用下方地址安装。完成当前任务后，完全退出并重新打开 DSH。
+
 **还没装 DSH？** 先从 [DeepSeek 官网](https://www.deepseek.com/zh/download/) 下载 Windows 或 macOS 桌面版，打开后试着发一句话。能收到 AI 回复，就可以装回形针了。已装好插件的读者可以[直接做练习](https://github.com/ye-zi-ming/dsh-backstitch#help)。
 
 1. 打开 DSH 桌面版，在左侧点 **插件**，再点右上角 **添加插件**。
-2. 复制下面一整行，粘贴到 **包名或地址**。Windows 和 Mac 通用。也可以右键或长按[安装链接](https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz)，选择复制链接。
+2. 复制下面一整行，粘贴到弹窗顶部的输入框。Windows 和 Mac 通用。也可以右键或长按[安装链接](https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz)，选择复制链接。
 
 ```text
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-3. 核对地址来自本项目，点 **安装 → 立即启用**。回到插件列表，找到 **回形针**，确认右侧开关已打开。
+3. 核对地址来自本项目，点 **安装 → 立即启用**。在插件列表点 **回形针**。DSH 0.4 的详情页显示 **停用插件** 就说明已启用，不用再点。旧版界面请确认插件开关已打开。
 
-<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-zh-small.png">![插件列表中的回形针。右侧开关打开表示插件已启用。](assets/first-enabled-zh.png)</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-zh-small.png">![回形针 v0.1.6 已启用，可看到「停用插件」按钮。](assets/first-enabled-zh.png)</picture>
 
 **装好就能用「帮帮我」。** 「回形针模式」是另一个开关，默认关闭。先试一轮，不用改设置。
 
-[看安装步骤图](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#install) · [Windows 离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) · [macOS 安装包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) · [Web 版和升级方法](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#other-install)
+[看安装步骤图](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#install) · [Windows 离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6-Windows.zip) · [macOS 安装包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6.tgz) · [Web 版和升级方法](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md#other-install)
 
 <a name="help"></a>
 
@@ -185,6 +187,6 @@ https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backst
 
 ---
 
-[v0.1.5 下载与更新](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5) · [完整手册](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md) · [DSH 插件市场](https://awesome-dsh-plugin.com/zh/p/ye-zi-ming/dsh-backstitch/) · [反馈问题](https://github.com/ye-zi-ming/dsh-backstitch/issues)
+[v0.1.6 下载与更新](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.6) · [完整手册](https://github.com/ye-zi-ming/dsh-backstitch/blob/main/GUIDE.zh.md) · [DSH 插件市场](https://awesome-dsh-plugin.com/zh/p/ye-zi-ming/dsh-backstitch/) · [反馈问题](https://github.com/ye-zi-ming/dsh-backstitch/issues)
 
 © 2026 [Zi-Ming Ye](https://github.com/ye-zi-ming) · [专有许可](LICENSE)。个人、单位内部和收费客户项目可用。禁止对外分发、转售或集成插件。

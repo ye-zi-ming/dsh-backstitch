@@ -1,6 +1,6 @@
 {
   "name": "dsh-backstitch",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
   "author": {
@@ -26,7 +26,7 @@
   "type": "module",
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
   },
   "main": "lib/host.js",
   "exports": {

@@ -2,7 +2,7 @@
 
 [第一次用，从这里开始](https://github.com/ye-zi-ming/dsh-backstitch#help) · [发送前增强](https://github.com/ye-zi-ming/dsh-backstitch#mode) · [English](GUIDE.en.md)
 
-**左侧的插件开关**决定回形针能不能用。**输入框里的回形针模式**决定以后每条消息要不要自动分析。只想偶尔问一次，启用插件、保持模式关闭即可。
+**插件管理中的启用状态**决定回形针能不能用。**输入框里的回形针模式**决定以后每条消息要不要自动分析。只想偶尔问一次，启用插件、保持模式关闭即可。
 
 [安装](#install) · [功能速查](#features) · [找成长曲线](#growth) · [该不该打断](#timing) · [比较做法](#compare) · [费用与隐私](#data)
 
@@ -12,7 +12,7 @@
 
 1. 打开 [DeepSeek Harness 桌面版](https://www.deepseek.com/zh/download/)，确认能发消息并收到 AI 回答。
 2. 点左侧 **插件**，再点右上角 **添加插件**。直接点文字旁的加号或文字，右边的小箭头是其他安装方式。
-3. 复制下面一整行，填入 **包名或地址**。这是弹窗最上面的长框。
+3. 复制下面一整行，粘贴到弹窗顶部的输入框。旧版可能标作 **包名或地址**。
 
 ```text
 https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
@@ -21,15 +21,17 @@ https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backst
 ![把下载地址粘贴到蓝框里，再点弹窗底部的安装。](assets/first-install-zh.png)
 
 4. 输入框可能只显示地址的一部分。确认复制了整行，末尾是 `dsh-backstitch.tgz`，再点 **安装**。安装完成后点 **立即启用**。
-5. 在插件列表里找到 **回形针**。右侧开关已打开，就可以回到对话里[用一次「帮帮我」](https://github.com/ye-zi-ming/dsh-backstitch#help)。
+5. 在插件列表里点 **回形针**。DSH 0.4 显示 **停用插件** 就表示已启用，旧版会显示打开的开关。回到对话里[用一次「帮帮我」](https://github.com/ye-zi-ming/dsh-backstitch#help)。
 
-<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-zh-small.png">![回形针插件的启用开关在右侧。点左边的名称可看详情。](assets/first-enabled-zh.png)</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/first-enabled-zh-small.png">![回形针 v0.1.6 已启用，按钮显示「停用插件」。](assets/first-enabled-zh.png)</picture>
 
 也可以在 [DSH 插件市场](https://awesome-dsh-plugin.com/zh/p/ye-zi-ming/dsh-backstitch/) 搜索 `dsh-backstitch`。市场显示的版本较早时，用上面的固定地址获取最新正式版。已安装旧版请先看下方的升级说明。
 
 <a name="other-install"></a>
 
 ## Web 版、离线安装和升级
+
+**升级到 DSH 0.4 后看不到「帮帮我」？** 请更新到回形针 **v0.1.6**。此版恢复输入框上方的纠偏提醒，也支持原有的 DSH 0.3 系列。若市场仍显示旧版，可直接用下方地址安装。完成当前任务后，完全退出并重新打开 DSH。
 
 平时从电脑上的 DSH 应用进入对话，直接用上面的桌面版步骤。平时通过浏览器连接自己启动的 DSH 服务，展开 Web 版说明。
 
@@ -50,15 +52,15 @@ dsh.cmd plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/re
 dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releases/latest/download/dsh-backstitch.tgz
 ```
 
-用 `web` 配置重启 DSH 服务，再刷新页面。桌面版和 Web 版分别安装，分别保存记录。桌面版自带运行环境。插件兼容 DSH `^0.3.0-rc.2`、Node.js `^22.19.0 || >=24.0.0`。
+用 `web` 配置重启 DSH 服务，再刷新页面。桌面版和 Web 版分别安装，分别保存记录。桌面版自带运行环境。插件兼容 DSH `^0.3.0-rc.2 || ^0.4.0-rc.1`、Node.js `^22.19.0 || >=24.0.0`。
 
 </details>
 
-**需要离线安装？** 下载对应的 v0.1.5 安装包。
+**需要离线安装？** 下载对应的 v0.1.6 安装包。
 
 <div align="center">
 
-[![下载 macOS 插件包 (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) [![下载 Windows 离线包 (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip)
+[![下载 macOS 插件包 (.tgz)](assets/mac.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6.tgz) [![下载 Windows 离线包 (.zip)](assets/windows.svg)](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6-Windows.zip)
 
 </div>
 
@@ -67,24 +69,24 @@ dsh plugin --profile web add https://github.com/ye-zi-ming/dsh-backstitch/releas
 
 | 系统 | 下载后怎么做 |
 | --- | --- |
-| [macOS · 下载插件包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5.tgz) | 保留 `.tgz` 文件。在 Finder 选中文件，按 `⌥⌘C` 复制完整路径。 |
-| [Windows · 下载离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/dsh-backstitch-0.1.5-Windows.zip) | 右键选「全部解压」，打开 `START.html`，点 **复制安装地址**。保留里面的 `.tgz`。 |
+| [macOS · 下载插件包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6.tgz) | 保留 `.tgz` 文件。在 Finder 选中文件，按 `⌥⌘C` 复制完整路径。 |
+| [Windows · 下载离线包](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/dsh-backstitch-0.1.6-Windows.zip) | 右键选「全部解压」，打开 `START.html`，点 **复制安装地址**。保留里面的 `.tgz`。 |
 
-将地址粘贴到 **插件 → 添加插件 → 包名或地址**，点 **安装 → 立即启用**。Windows 手动复制路径时，去掉两端的双引号。Mac 浏览器若自动解压了文件，可以直接用上面的在线地址。
+打开 **插件 → 添加插件**，将地址粘贴到顶部的输入框，点 **安装 → 立即启用**。Windows 手动复制路径时，去掉两端的双引号。Mac 浏览器若自动解压了文件，可以直接用上面的在线地址。
 
 Web 版离线安装时，进入存放 `.tgz` 的目录，按系统执行一条命令。
 
 ```powershell
-dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.5.tgz" -ErrorAction Stop).Path.Replace('\','/'))
+dsh.cmd plugin --profile web add ("file:" + (Resolve-Path -LiteralPath ".\dsh-backstitch-0.1.6.tgz" -ErrorAction Stop).Path.Replace('\','/'))
 ```
 
 ```sh
-dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
+dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.6.tgz"
 ```
 
 升级前先完成手头的任务。市场显示 **更新** 时可以直接更新。通过链接或本地包安装的插件，若 DSH 提示已安装，按提示先卸载旧插件再添加新版。升级后完全退出并重开 DSH，macOS 可按 `⌘Q`，Windows 可从系统托盘退出。回形针的本地记录独立存放。
 
-[下载 SHA-256 校验值](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.5/SHA256SUMS) · [全部发行文件](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.5)
+[下载 SHA-256 校验值](https://github.com/ye-zi-ming/dsh-backstitch/releases/download/v0.1.6/SHA256SUMS) · [全部发行文件](https://github.com/ye-zi-ming/dsh-backstitch/releases/tag/v0.1.6)
 
 </details>
 
@@ -211,7 +213,7 @@ dsh plugin --profile web add "file:$PWD/dsh-backstitch-0.1.5.tgz"
 
 ## 看见自己怎么进步
 
-1. 点左侧 **插件**，在列表里点 **回形针** 的名称。别点右侧开关，点它会停用插件。
+1. 点左侧 **插件**，在列表里点 **回形针** 的名称，然后选 **设置**。
 2. 在详情里往下找 **包含的组件**，点蓝框标出的 **回形针 ›**。
 
 <picture><source media="(max-width: 600px)" srcset="assets/first-config-zh-small.png">![插件详情中的回形针组件，右边显示运行中。](assets/first-config-zh.png)</picture>
